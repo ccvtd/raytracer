@@ -1,0 +1,7565 @@
+{
+    "window": {
+        "width": 2560,
+        "height": 1600
+    },
+    "camera": {
+        "initial_position": [
+            0,
+            0,
+            0
+        ],
+        "initial_direction": [
+            1,
+            0,
+            0
+        ]
+    },
+    "light": {
+        "initial_position": [
+            -100,
+            1000,
+            0
+        ]
+    },
+    "shapes": [
+        {
+            "name": "floor",
+            "type": "plane",
+            "position": [
+                0,
+                -700,
+                100
+            ],
+            "vector": [
+                0,
+                1,
+                0
+            ],
+            "color": [
+                255,
+                255,
+                255
+            ]
+        },
+        {
+            "name": "wall",
+            "type": "plane",
+            "position": [
+                5000,
+                2000,
+                100
+            ],
+            "vector": [
+                -1,
+                0,
+                0
+            ],
+            "color": [
+                150,
+                200,
+                255
+            ]
+        },
+        {
+            "name": "auto_0",
+            "type": "sphere",
+            "center": [
+                1733,
+                718,
+                3
+            ],
+            "radius": 34,
+            "color": [
+                22,
+                215,
+                105
+            ]
+        },
+        {
+            "name": "auto_1",
+            "type": "sphere",
+            "center": [
+                2295,
+                -275,
+                -544
+            ],
+            "radius": 59,
+            "color": [
+                211,
+                122,
+                241
+            ]
+        },
+        {
+            "name": "auto_2",
+            "type": "sphere",
+            "center": [
+                4154,
+                43,
+                -1073
+            ],
+            "radius": 28,
+            "color": [
+                133,
+                184,
+                167
+            ]
+        },
+        {
+            "name": "auto_3",
+            "type": "sphere",
+            "center": [
+                1365,
+                80,
+                -551
+            ],
+            "radius": 29,
+            "color": [
+                120,
+                201,
+                227
+            ]
+        },
+        {
+            "name": "auto_4",
+            "type": "sphere",
+            "center": [
+                3199,
+                -208,
+                -1406
+            ],
+            "radius": 16,
+            "color": [
+                151,
+                210,
+                21
+            ]
+        },
+        {
+            "name": "auto_5",
+            "type": "sphere",
+            "center": [
+                4702,
+                -108,
+                -911
+            ],
+            "radius": 34,
+            "color": [
+                81,
+                152,
+                63
+            ]
+        },
+        {
+            "name": "auto_6",
+            "type": "sphere",
+            "center": [
+                2219,
+                -639,
+                296
+            ],
+            "radius": 33,
+            "color": [
+                33,
+                27,
+                122
+            ]
+        },
+        {
+            "name": "auto_7",
+            "type": "sphere",
+            "center": [
+                1685,
+                900,
+                -1413
+            ],
+            "radius": 74,
+            "color": [
+                85,
+                23,
+                111
+            ]
+        },
+        {
+            "name": "auto_8",
+            "type": "sphere",
+            "center": [
+                1265,
+                607,
+                1142
+            ],
+            "radius": 21,
+            "color": [
+                133,
+                114,
+                13
+            ]
+        },
+        {
+            "name": "auto_9",
+            "type": "sphere",
+            "center": [
+                4171,
+                203,
+                1864
+            ],
+            "radius": 34,
+            "color": [
+                76,
+                235,
+                253
+            ]
+        },
+        {
+            "name": "auto_10",
+            "type": "sphere",
+            "center": [
+                4143,
+                -288,
+                1201
+            ],
+            "radius": 38,
+            "color": [
+                213,
+                150,
+                229
+            ]
+        },
+        {
+            "name": "auto_11",
+            "type": "sphere",
+            "center": [
+                711,
+                -567,
+                -683
+            ],
+            "radius": 17,
+            "color": [
+                201,
+                33,
+                134
+            ]
+        },
+        {
+            "name": "auto_12",
+            "type": "sphere",
+            "center": [
+                2854,
+                911,
+                620
+            ],
+            "radius": 43,
+            "color": [
+                111,
+                10,
+                202
+            ]
+        },
+        {
+            "name": "auto_13",
+            "type": "sphere",
+            "center": [
+                2199,
+                199,
+                1263
+            ],
+            "radius": 27,
+            "color": [
+                25,
+                123,
+                178
+            ]
+        },
+        {
+            "name": "auto_14",
+            "type": "sphere",
+            "center": [
+                2055,
+                -168,
+                -1570
+            ],
+            "radius": 66,
+            "color": [
+                26,
+                97,
+                210
+            ]
+        },
+        {
+            "name": "auto_15",
+            "type": "sphere",
+            "center": [
+                2890,
+                264,
+                -461
+            ],
+            "radius": 33,
+            "color": [
+                213,
+                88,
+                160
+            ]
+        },
+        {
+            "name": "auto_16",
+            "type": "sphere",
+            "center": [
+                2055,
+                -79,
+                -817
+            ],
+            "radius": 10,
+            "color": [
+                104,
+                201,
+                125
+            ]
+        },
+        {
+            "name": "auto_17",
+            "type": "sphere",
+            "center": [
+                3352,
+                826,
+                -1249
+            ],
+            "radius": 75,
+            "color": [
+                133,
+                35,
+                216
+            ]
+        },
+        {
+            "name": "auto_18",
+            "type": "sphere",
+            "center": [
+                2175,
+                5,
+                -1685
+            ],
+            "radius": 17,
+            "color": [
+                202,
+                79,
+                42
+            ]
+        },
+        {
+            "name": "auto_19",
+            "type": "sphere",
+            "center": [
+                428,
+                781,
+                332
+            ],
+            "radius": 21,
+            "color": [
+                48,
+                106,
+                117
+            ]
+        },
+        {
+            "name": "auto_20",
+            "type": "sphere",
+            "center": [
+                1202,
+                -330,
+                1457
+            ],
+            "radius": 32,
+            "color": [
+                182,
+                203,
+                45
+            ]
+        },
+        {
+            "name": "auto_21",
+            "type": "sphere",
+            "center": [
+                2428,
+                -440,
+                -1774
+            ],
+            "radius": 73,
+            "color": [
+                57,
+                224,
+                206
+            ]
+        },
+        {
+            "name": "auto_22",
+            "type": "sphere",
+            "center": [
+                1924,
+                -32,
+                205
+            ],
+            "radius": 19,
+            "color": [
+                228,
+                136,
+                80
+            ]
+        },
+        {
+            "name": "auto_23",
+            "type": "sphere",
+            "center": [
+                2337,
+                -611,
+                -1172
+            ],
+            "radius": 73,
+            "color": [
+                36,
+                139,
+                55
+            ]
+        },
+        {
+            "name": "auto_24",
+            "type": "sphere",
+            "center": [
+                2496,
+                -245,
+                286
+            ],
+            "radius": 12,
+            "color": [
+                41,
+                218,
+                46
+            ]
+        },
+        {
+            "name": "auto_25",
+            "type": "sphere",
+            "center": [
+                4504,
+                -31,
+                -142
+            ],
+            "radius": 33,
+            "color": [
+                189,
+                110,
+                157
+            ]
+        },
+        {
+            "name": "auto_26",
+            "type": "sphere",
+            "center": [
+                4534,
+                -130,
+                -1707
+            ],
+            "radius": 10,
+            "color": [
+                147,
+                178,
+                103
+            ]
+        },
+        {
+            "name": "auto_27",
+            "type": "sphere",
+            "center": [
+                3506,
+                -601,
+                -1826
+            ],
+            "radius": 47,
+            "color": [
+                203,
+                224,
+                78
+            ]
+        },
+        {
+            "name": "auto_28",
+            "type": "sphere",
+            "center": [
+                3010,
+                895,
+                687
+            ],
+            "radius": 66,
+            "color": [
+                78,
+                123,
+                226
+            ]
+        },
+        {
+            "name": "auto_29",
+            "type": "sphere",
+            "center": [
+                3080,
+                504,
+                469
+            ],
+            "radius": 48,
+            "color": [
+                208,
+                91,
+                221
+            ]
+        },
+        {
+            "name": "auto_30",
+            "type": "sphere",
+            "center": [
+                3037,
+                204,
+                -276
+            ],
+            "radius": 67,
+            "color": [
+                23,
+                184,
+                162
+            ]
+        },
+        {
+            "name": "auto_31",
+            "type": "sphere",
+            "center": [
+                3324,
+                397,
+                -1767
+            ],
+            "radius": 47,
+            "color": [
+                80,
+                85,
+                208
+            ]
+        },
+        {
+            "name": "auto_32",
+            "type": "sphere",
+            "center": [
+                1466,
+                -84,
+                -1857
+            ],
+            "radius": 27,
+            "color": [
+                65,
+                80,
+                40
+            ]
+        },
+        {
+            "name": "auto_33",
+            "type": "sphere",
+            "center": [
+                3342,
+                482,
+                1704
+            ],
+            "radius": 63,
+            "color": [
+                17,
+                207,
+                109
+            ]
+        },
+        {
+            "name": "auto_34",
+            "type": "sphere",
+            "center": [
+                1202,
+                399,
+                -1924
+            ],
+            "radius": 30,
+            "color": [
+                248,
+                172,
+                113
+            ]
+        },
+        {
+            "name": "auto_35",
+            "type": "sphere",
+            "center": [
+                2823,
+                791,
+                -774
+            ],
+            "radius": 15,
+            "color": [
+                0,
+                237,
+                46
+            ]
+        },
+        {
+            "name": "auto_36",
+            "type": "sphere",
+            "center": [
+                3099,
+                -440,
+                -1053
+            ],
+            "radius": 22,
+            "color": [
+                79,
+                87,
+                235
+            ]
+        },
+        {
+            "name": "auto_37",
+            "type": "sphere",
+            "center": [
+                1051,
+                -199,
+                -405
+            ],
+            "radius": 53,
+            "color": [
+                13,
+                132,
+                240
+            ]
+        },
+        {
+            "name": "auto_38",
+            "type": "sphere",
+            "center": [
+                1597,
+                -20,
+                -1881
+            ],
+            "radius": 47,
+            "color": [
+                109,
+                25,
+                139
+            ]
+        },
+        {
+            "name": "auto_39",
+            "type": "sphere",
+            "center": [
+                1513,
+                439,
+                -1729
+            ],
+            "radius": 78,
+            "color": [
+                89,
+                56,
+                182
+            ]
+        },
+        {
+            "name": "auto_40",
+            "type": "sphere",
+            "center": [
+                1980,
+                369,
+                918
+            ],
+            "radius": 27,
+            "color": [
+                58,
+                219,
+                148
+            ]
+        },
+        {
+            "name": "auto_41",
+            "type": "sphere",
+            "center": [
+                2784,
+                679,
+                -1396
+            ],
+            "radius": 45,
+            "color": [
+                11,
+                183,
+                0
+            ]
+        },
+        {
+            "name": "auto_42",
+            "type": "sphere",
+            "center": [
+                2755,
+                880,
+                1329
+            ],
+            "radius": 73,
+            "color": [
+                51,
+                178,
+                198
+            ]
+        },
+        {
+            "name": "auto_43",
+            "type": "sphere",
+            "center": [
+                3832,
+                958,
+                1411
+            ],
+            "radius": 17,
+            "color": [
+                83,
+                94,
+                199
+            ]
+        },
+        {
+            "name": "auto_44",
+            "type": "sphere",
+            "center": [
+                4298,
+                -290,
+                -1657
+            ],
+            "radius": 54,
+            "color": [
+                99,
+                155,
+                255
+            ]
+        },
+        {
+            "name": "auto_45",
+            "type": "sphere",
+            "center": [
+                2289,
+                279,
+                1682
+            ],
+            "radius": 77,
+            "color": [
+                29,
+                145,
+                86
+            ]
+        },
+        {
+            "name": "auto_46",
+            "type": "sphere",
+            "center": [
+                3003,
+                -303,
+                -268
+            ],
+            "radius": 25,
+            "color": [
+                68,
+                123,
+                240
+            ]
+        },
+        {
+            "name": "auto_47",
+            "type": "sphere",
+            "center": [
+                1754,
+                419,
+                -767
+            ],
+            "radius": 26,
+            "color": [
+                69,
+                163,
+                165
+            ]
+        },
+        {
+            "name": "auto_48",
+            "type": "sphere",
+            "center": [
+                3190,
+                244,
+                -993
+            ],
+            "radius": 24,
+            "color": [
+                45,
+                161,
+                13
+            ]
+        },
+        {
+            "name": "auto_49",
+            "type": "sphere",
+            "center": [
+                3693,
+                312,
+                -205
+            ],
+            "radius": 31,
+            "color": [
+                65,
+                13,
+                222
+            ]
+        },
+        {
+            "name": "auto_50",
+            "type": "sphere",
+            "center": [
+                656,
+                307,
+                -1530
+            ],
+            "radius": 33,
+            "color": [
+                215,
+                162,
+                152
+            ]
+        },
+        {
+            "name": "auto_51",
+            "type": "sphere",
+            "center": [
+                989,
+                593,
+                1426
+            ],
+            "radius": 55,
+            "color": [
+                194,
+                80,
+                141
+            ]
+        },
+        {
+            "name": "auto_52",
+            "type": "sphere",
+            "center": [
+                4494,
+                -385,
+                851
+            ],
+            "radius": 44,
+            "color": [
+                100,
+                59,
+                62
+            ]
+        },
+        {
+            "name": "auto_53",
+            "type": "sphere",
+            "center": [
+                4156,
+                -558,
+                30
+            ],
+            "radius": 30,
+            "color": [
+                221,
+                156,
+                148
+            ]
+        },
+        {
+            "name": "auto_54",
+            "type": "sphere",
+            "center": [
+                1224,
+                -69,
+                945
+            ],
+            "radius": 58,
+            "color": [
+                45,
+                126,
+                10
+            ]
+        },
+        {
+            "name": "auto_55",
+            "type": "sphere",
+            "center": [
+                519,
+                309,
+                739
+            ],
+            "radius": 16,
+            "color": [
+                134,
+                220,
+                131
+            ]
+        },
+        {
+            "name": "auto_56",
+            "type": "sphere",
+            "center": [
+                2777,
+                849,
+                -895
+            ],
+            "radius": 37,
+            "color": [
+                157,
+                147,
+                155
+            ]
+        },
+        {
+            "name": "auto_57",
+            "type": "sphere",
+            "center": [
+                1408,
+                -482,
+                1146
+            ],
+            "radius": 21,
+            "color": [
+                67,
+                81,
+                13
+            ]
+        },
+        {
+            "name": "auto_58",
+            "type": "sphere",
+            "center": [
+                2063,
+                156,
+                1822
+            ],
+            "radius": 28,
+            "color": [
+                98,
+                37,
+                25
+            ]
+        },
+        {
+            "name": "auto_59",
+            "type": "sphere",
+            "center": [
+                4426,
+                -196,
+                895
+            ],
+            "radius": 71,
+            "color": [
+                112,
+                114,
+                104
+            ]
+        },
+        {
+            "name": "auto_60",
+            "type": "sphere",
+            "center": [
+                1914,
+                -34,
+                -947
+            ],
+            "radius": 66,
+            "color": [
+                39,
+                252,
+                110
+            ]
+        },
+        {
+            "name": "auto_61",
+            "type": "sphere",
+            "center": [
+                3861,
+                -227,
+                1472
+            ],
+            "radius": 58,
+            "color": [
+                209,
+                48,
+                26
+            ]
+        },
+        {
+            "name": "auto_62",
+            "type": "sphere",
+            "center": [
+                1041,
+                -665,
+                -666
+            ],
+            "radius": 70,
+            "color": [
+                128,
+                194,
+                88
+            ]
+        },
+        {
+            "name": "auto_63",
+            "type": "sphere",
+            "center": [
+                2592,
+                346,
+                1403
+            ],
+            "radius": 26,
+            "color": [
+                222,
+                44,
+                234
+            ]
+        },
+        {
+            "name": "auto_64",
+            "type": "sphere",
+            "center": [
+                3456,
+                582,
+                1000
+            ],
+            "radius": 56,
+            "color": [
+                133,
+                206,
+                3
+            ]
+        },
+        {
+            "name": "auto_65",
+            "type": "sphere",
+            "center": [
+                2875,
+                -491,
+                1920
+            ],
+            "radius": 64,
+            "color": [
+                121,
+                186,
+                232
+            ]
+        },
+        {
+            "name": "auto_66",
+            "type": "sphere",
+            "center": [
+                1625,
+                -101,
+                -1473
+            ],
+            "radius": 12,
+            "color": [
+                226,
+                230,
+                56
+            ]
+        },
+        {
+            "name": "auto_67",
+            "type": "sphere",
+            "center": [
+                4395,
+                470,
+                -1392
+            ],
+            "radius": 24,
+            "color": [
+                252,
+                210,
+                65
+            ]
+        },
+        {
+            "name": "auto_68",
+            "type": "sphere",
+            "center": [
+                943,
+                -554,
+                -1630
+            ],
+            "radius": 74,
+            "color": [
+                79,
+                98,
+                204
+            ]
+        },
+        {
+            "name": "auto_69",
+            "type": "sphere",
+            "center": [
+                4296,
+                948,
+                -1493
+            ],
+            "radius": 19,
+            "color": [
+                241,
+                54,
+                144
+            ]
+        },
+        {
+            "name": "auto_70",
+            "type": "sphere",
+            "center": [
+                4985,
+                109,
+                -849
+            ],
+            "radius": 24,
+            "color": [
+                48,
+                171,
+                84
+            ]
+        },
+        {
+            "name": "auto_71",
+            "type": "sphere",
+            "center": [
+                4192,
+                786,
+                -966
+            ],
+            "radius": 75,
+            "color": [
+                81,
+                159,
+                21
+            ]
+        },
+        {
+            "name": "auto_72",
+            "type": "sphere",
+            "center": [
+                3579,
+                -310,
+                1686
+            ],
+            "radius": 48,
+            "color": [
+                53,
+                133,
+                21
+            ]
+        },
+        {
+            "name": "auto_73",
+            "type": "sphere",
+            "center": [
+                2491,
+                735,
+                735
+            ],
+            "radius": 21,
+            "color": [
+                253,
+                69,
+                244
+            ]
+        },
+        {
+            "name": "auto_74",
+            "type": "sphere",
+            "center": [
+                2164,
+                -202,
+                1304
+            ],
+            "radius": 47,
+            "color": [
+                151,
+                86,
+                121
+            ]
+        },
+        {
+            "name": "auto_75",
+            "type": "sphere",
+            "center": [
+                1032,
+                -378,
+                -425
+            ],
+            "radius": 66,
+            "color": [
+                0,
+                127,
+                144
+            ]
+        },
+        {
+            "name": "auto_76",
+            "type": "sphere",
+            "center": [
+                1045,
+                37,
+                -548
+            ],
+            "radius": 70,
+            "color": [
+                85,
+                23,
+                146
+            ]
+        },
+        {
+            "name": "auto_77",
+            "type": "sphere",
+            "center": [
+                2653,
+                249,
+                -1483
+            ],
+            "radius": 62,
+            "color": [
+                149,
+                243,
+                190
+            ]
+        },
+        {
+            "name": "auto_78",
+            "type": "sphere",
+            "center": [
+                795,
+                -223,
+                1319
+            ],
+            "radius": 19,
+            "color": [
+                194,
+                185,
+                27
+            ]
+        },
+        {
+            "name": "auto_79",
+            "type": "sphere",
+            "center": [
+                4650,
+                149,
+                -188
+            ],
+            "radius": 54,
+            "color": [
+                227,
+                41,
+                174
+            ]
+        },
+        {
+            "name": "auto_80",
+            "type": "sphere",
+            "center": [
+                2450,
+                452,
+                1589
+            ],
+            "radius": 44,
+            "color": [
+                115,
+                184,
+                170
+            ]
+        },
+        {
+            "name": "auto_81",
+            "type": "sphere",
+            "center": [
+                2365,
+                786,
+                -1522
+            ],
+            "radius": 74,
+            "color": [
+                109,
+                72,
+                104
+            ]
+        },
+        {
+            "name": "auto_82",
+            "type": "sphere",
+            "center": [
+                2222,
+                942,
+                1975
+            ],
+            "radius": 45,
+            "color": [
+                193,
+                186,
+                20
+            ]
+        },
+        {
+            "name": "auto_83",
+            "type": "sphere",
+            "center": [
+                2416,
+                -646,
+                1459
+            ],
+            "radius": 52,
+            "color": [
+                143,
+                37,
+                78
+            ]
+        },
+        {
+            "name": "auto_84",
+            "type": "sphere",
+            "center": [
+                2004,
+                919,
+                -14
+            ],
+            "radius": 27,
+            "color": [
+                224,
+                236,
+                131
+            ]
+        },
+        {
+            "name": "auto_85",
+            "type": "sphere",
+            "center": [
+                3736,
+                -274,
+                1110
+            ],
+            "radius": 10,
+            "color": [
+                222,
+                142,
+                26
+            ]
+        },
+        {
+            "name": "auto_86",
+            "type": "sphere",
+            "center": [
+                1921,
+                -443,
+                439
+            ],
+            "radius": 33,
+            "color": [
+                191,
+                161,
+                217
+            ]
+        },
+        {
+            "name": "auto_87",
+            "type": "sphere",
+            "center": [
+                4622,
+                35,
+                -1056
+            ],
+            "radius": 67,
+            "color": [
+                159,
+                212,
+                168
+            ]
+        },
+        {
+            "name": "auto_88",
+            "type": "sphere",
+            "center": [
+                3153,
+                -6,
+                412
+            ],
+            "radius": 48,
+            "color": [
+                13,
+                137,
+                83
+            ]
+        },
+        {
+            "name": "auto_89",
+            "type": "sphere",
+            "center": [
+                3402,
+                672,
+                -147
+            ],
+            "radius": 10,
+            "color": [
+                206,
+                221,
+                181
+            ]
+        },
+        {
+            "name": "auto_90",
+            "type": "sphere",
+            "center": [
+                3786,
+                676,
+                -1281
+            ],
+            "radius": 67,
+            "color": [
+                56,
+                91,
+                118
+            ]
+        },
+        {
+            "name": "auto_91",
+            "type": "sphere",
+            "center": [
+                1887,
+                786,
+                -1715
+            ],
+            "radius": 20,
+            "color": [
+                176,
+                21,
+                45
+            ]
+        },
+        {
+            "name": "auto_92",
+            "type": "sphere",
+            "center": [
+                3733,
+                482,
+                1659
+            ],
+            "radius": 74,
+            "color": [
+                59,
+                228,
+                141
+            ]
+        },
+        {
+            "name": "auto_93",
+            "type": "sphere",
+            "center": [
+                2954,
+                -166,
+                -800
+            ],
+            "radius": 40,
+            "color": [
+                166,
+                84,
+                64
+            ]
+        },
+        {
+            "name": "auto_94",
+            "type": "sphere",
+            "center": [
+                3013,
+                758,
+                1406
+            ],
+            "radius": 58,
+            "color": [
+                141,
+                219,
+                97
+            ]
+        },
+        {
+            "name": "auto_95",
+            "type": "sphere",
+            "center": [
+                2452,
+                -475,
+                -1688
+            ],
+            "radius": 16,
+            "color": [
+                94,
+                43,
+                186
+            ]
+        },
+        {
+            "name": "auto_96",
+            "type": "sphere",
+            "center": [
+                494,
+                682,
+                -1988
+            ],
+            "radius": 44,
+            "color": [
+                199,
+                94,
+                47
+            ]
+        },
+        {
+            "name": "auto_97",
+            "type": "sphere",
+            "center": [
+                3867,
+                794,
+                -1769
+            ],
+            "radius": 56,
+            "color": [
+                91,
+                4,
+                81
+            ]
+        },
+        {
+            "name": "auto_98",
+            "type": "sphere",
+            "center": [
+                2833,
+                -283,
+                -607
+            ],
+            "radius": 10,
+            "color": [
+                142,
+                139,
+                204
+            ]
+        },
+        {
+            "name": "auto_99",
+            "type": "sphere",
+            "center": [
+                666,
+                -526,
+                -936
+            ],
+            "radius": 38,
+            "color": [
+                142,
+                206,
+                39
+            ]
+        },
+        {
+            "name": "auto_100",
+            "type": "sphere",
+            "center": [
+                1675,
+                681,
+                1900
+            ],
+            "radius": 32,
+            "color": [
+                208,
+                123,
+                136
+            ]
+        },
+        {
+            "name": "auto_101",
+            "type": "sphere",
+            "center": [
+                4514,
+                264,
+                -1068
+            ],
+            "radius": 78,
+            "color": [
+                56,
+                232,
+                214
+            ]
+        },
+        {
+            "name": "auto_102",
+            "type": "sphere",
+            "center": [
+                2444,
+                580,
+                360
+            ],
+            "radius": 72,
+            "color": [
+                123,
+                113,
+                12
+            ]
+        },
+        {
+            "name": "auto_103",
+            "type": "sphere",
+            "center": [
+                2231,
+                -362,
+                1040
+            ],
+            "radius": 41,
+            "color": [
+                91,
+                51,
+                88
+            ]
+        },
+        {
+            "name": "auto_104",
+            "type": "sphere",
+            "center": [
+                2068,
+                970,
+                651
+            ],
+            "radius": 46,
+            "color": [
+                204,
+                147,
+                6
+            ]
+        },
+        {
+            "name": "auto_105",
+            "type": "sphere",
+            "center": [
+                4940,
+                -401,
+                906
+            ],
+            "radius": 35,
+            "color": [
+                131,
+                224,
+                249
+            ]
+        },
+        {
+            "name": "auto_106",
+            "type": "sphere",
+            "center": [
+                486,
+                -340,
+                -513
+            ],
+            "radius": 78,
+            "color": [
+                234,
+                56,
+                224
+            ]
+        },
+        {
+            "name": "auto_107",
+            "type": "sphere",
+            "center": [
+                3298,
+                799,
+                -551
+            ],
+            "radius": 26,
+            "color": [
+                37,
+                34,
+                238
+            ]
+        },
+        {
+            "name": "auto_108",
+            "type": "sphere",
+            "center": [
+                4198,
+                446,
+                786
+            ],
+            "radius": 23,
+            "color": [
+                228,
+                220,
+                202
+            ]
+        },
+        {
+            "name": "auto_109",
+            "type": "sphere",
+            "center": [
+                3916,
+                -355,
+                -1837
+            ],
+            "radius": 71,
+            "color": [
+                39,
+                59,
+                178
+            ]
+        },
+        {
+            "name": "auto_110",
+            "type": "sphere",
+            "center": [
+                4700,
+                -230,
+                143
+            ],
+            "radius": 80,
+            "color": [
+                231,
+                217,
+                118
+            ]
+        },
+        {
+            "name": "auto_111",
+            "type": "sphere",
+            "center": [
+                2752,
+                -605,
+                -1204
+            ],
+            "radius": 67,
+            "color": [
+                136,
+                4,
+                200
+            ]
+        },
+        {
+            "name": "auto_112",
+            "type": "sphere",
+            "center": [
+                3737,
+                448,
+                -1533
+            ],
+            "radius": 57,
+            "color": [
+                185,
+                98,
+                118
+            ]
+        },
+        {
+            "name": "auto_113",
+            "type": "sphere",
+            "center": [
+                562,
+                220,
+                1208
+            ],
+            "radius": 80,
+            "color": [
+                111,
+                140,
+                11
+            ]
+        },
+        {
+            "name": "auto_114",
+            "type": "sphere",
+            "center": [
+                2382,
+                607,
+                -1582
+            ],
+            "radius": 15,
+            "color": [
+                250,
+                152,
+                191
+            ]
+        },
+        {
+            "name": "auto_115",
+            "type": "sphere",
+            "center": [
+                2607,
+                296,
+                -1768
+            ],
+            "radius": 32,
+            "color": [
+                103,
+                115,
+                22
+            ]
+        },
+        {
+            "name": "auto_116",
+            "type": "sphere",
+            "center": [
+                4056,
+                -290,
+                -1912
+            ],
+            "radius": 71,
+            "color": [
+                6,
+                209,
+                184
+            ]
+        },
+        {
+            "name": "auto_117",
+            "type": "sphere",
+            "center": [
+                776,
+                994,
+                -1971
+            ],
+            "radius": 59,
+            "color": [
+                172,
+                227,
+                182
+            ]
+        },
+        {
+            "name": "auto_118",
+            "type": "sphere",
+            "center": [
+                1326,
+                -297,
+                766
+            ],
+            "radius": 53,
+            "color": [
+                171,
+                223,
+                164
+            ]
+        },
+        {
+            "name": "auto_119",
+            "type": "sphere",
+            "center": [
+                1235,
+                376,
+                950
+            ],
+            "radius": 44,
+            "color": [
+                71,
+                23,
+                234
+            ]
+        },
+        {
+            "name": "auto_120",
+            "type": "sphere",
+            "center": [
+                366,
+                239,
+                -155
+            ],
+            "radius": 19,
+            "color": [
+                233,
+                63,
+                56
+            ]
+        },
+        {
+            "name": "auto_121",
+            "type": "sphere",
+            "center": [
+                4435,
+                -118,
+                753
+            ],
+            "radius": 62,
+            "color": [
+                114,
+                157,
+                31
+            ]
+        },
+        {
+            "name": "auto_122",
+            "type": "sphere",
+            "center": [
+                2458,
+                55,
+                -373
+            ],
+            "radius": 12,
+            "color": [
+                21,
+                230,
+                86
+            ]
+        },
+        {
+            "name": "auto_123",
+            "type": "sphere",
+            "center": [
+                1961,
+                -575,
+                1987
+            ],
+            "radius": 55,
+            "color": [
+                204,
+                64,
+                178
+            ]
+        },
+        {
+            "name": "auto_124",
+            "type": "sphere",
+            "center": [
+                4872,
+                -620,
+                -995
+            ],
+            "radius": 42,
+            "color": [
+                100,
+                166,
+                25
+            ]
+        },
+        {
+            "name": "auto_125",
+            "type": "sphere",
+            "center": [
+                1653,
+                -399,
+                1170
+            ],
+            "radius": 60,
+            "color": [
+                173,
+                213,
+                209
+            ]
+        },
+        {
+            "name": "auto_126",
+            "type": "sphere",
+            "center": [
+                2682,
+                -641,
+                308
+            ],
+            "radius": 78,
+            "color": [
+                242,
+                223,
+                28
+            ]
+        },
+        {
+            "name": "auto_127",
+            "type": "sphere",
+            "center": [
+                2459,
+                -177,
+                1108
+            ],
+            "radius": 29,
+            "color": [
+                124,
+                36,
+                224
+            ]
+        },
+        {
+            "name": "auto_128",
+            "type": "sphere",
+            "center": [
+                654,
+                -421,
+                -1708
+            ],
+            "radius": 34,
+            "color": [
+                234,
+                10,
+                70
+            ]
+        },
+        {
+            "name": "auto_129",
+            "type": "sphere",
+            "center": [
+                3449,
+                -282,
+                745
+            ],
+            "radius": 28,
+            "color": [
+                200,
+                150,
+                179
+            ]
+        },
+        {
+            "name": "auto_130",
+            "type": "sphere",
+            "center": [
+                3984,
+                -275,
+                -1115
+            ],
+            "radius": 28,
+            "color": [
+                17,
+                226,
+                240
+            ]
+        },
+        {
+            "name": "auto_131",
+            "type": "sphere",
+            "center": [
+                2588,
+                501,
+                1443
+            ],
+            "radius": 49,
+            "color": [
+                47,
+                180,
+                210
+            ]
+        },
+        {
+            "name": "auto_132",
+            "type": "sphere",
+            "center": [
+                1117,
+                -458,
+                624
+            ],
+            "radius": 11,
+            "color": [
+                230,
+                205,
+                149
+            ]
+        },
+        {
+            "name": "auto_133",
+            "type": "sphere",
+            "center": [
+                3564,
+                -105,
+                1226
+            ],
+            "radius": 47,
+            "color": [
+                58,
+                101,
+                123
+            ]
+        },
+        {
+            "name": "auto_134",
+            "type": "sphere",
+            "center": [
+                4285,
+                205,
+                1156
+            ],
+            "radius": 48,
+            "color": [
+                194,
+                131,
+                178
+            ]
+        },
+        {
+            "name": "auto_135",
+            "type": "sphere",
+            "center": [
+                4229,
+                467,
+                -726
+            ],
+            "radius": 12,
+            "color": [
+                96,
+                247,
+                27
+            ]
+        },
+        {
+            "name": "auto_136",
+            "type": "sphere",
+            "center": [
+                4356,
+                -229,
+                966
+            ],
+            "radius": 38,
+            "color": [
+                160,
+                178,
+                12
+            ]
+        },
+        {
+            "name": "auto_137",
+            "type": "sphere",
+            "center": [
+                3963,
+                407,
+                -1729
+            ],
+            "radius": 44,
+            "color": [
+                112,
+                208,
+                118
+            ]
+        },
+        {
+            "name": "auto_138",
+            "type": "sphere",
+            "center": [
+                4063,
+                -485,
+                1775
+            ],
+            "radius": 10,
+            "color": [
+                3,
+                113,
+                7
+            ]
+        },
+        {
+            "name": "auto_139",
+            "type": "sphere",
+            "center": [
+                3091,
+                859,
+                1592
+            ],
+            "radius": 67,
+            "color": [
+                127,
+                26,
+                234
+            ]
+        },
+        {
+            "name": "auto_140",
+            "type": "sphere",
+            "center": [
+                2801,
+                -267,
+                1972
+            ],
+            "radius": 15,
+            "color": [
+                103,
+                185,
+                36
+            ]
+        },
+        {
+            "name": "auto_141",
+            "type": "sphere",
+            "center": [
+                4205,
+                -563,
+                -361
+            ],
+            "radius": 14,
+            "color": [
+                132,
+                45,
+                234
+            ]
+        },
+        {
+            "name": "auto_142",
+            "type": "sphere",
+            "center": [
+                1962,
+                602,
+                -863
+            ],
+            "radius": 13,
+            "color": [
+                82,
+                19,
+                40
+            ]
+        },
+        {
+            "name": "auto_143",
+            "type": "sphere",
+            "center": [
+                415,
+                54,
+                901
+            ],
+            "radius": 44,
+            "color": [
+                223,
+                119,
+                41
+            ]
+        },
+        {
+            "name": "auto_144",
+            "type": "sphere",
+            "center": [
+                4498,
+                434,
+                -1531
+            ],
+            "radius": 41,
+            "color": [
+                150,
+                93,
+                16
+            ]
+        },
+        {
+            "name": "auto_145",
+            "type": "sphere",
+            "center": [
+                3491,
+                -697,
+                -228
+            ],
+            "radius": 52,
+            "color": [
+                24,
+                244,
+                212
+            ]
+        },
+        {
+            "name": "auto_146",
+            "type": "sphere",
+            "center": [
+                390,
+                -263,
+                885
+            ],
+            "radius": 74,
+            "color": [
+                168,
+                105,
+                215
+            ]
+        },
+        {
+            "name": "auto_147",
+            "type": "sphere",
+            "center": [
+                3257,
+                -177,
+                -1518
+            ],
+            "radius": 19,
+            "color": [
+                216,
+                87,
+                179
+            ]
+        },
+        {
+            "name": "auto_148",
+            "type": "sphere",
+            "center": [
+                4410,
+                -527,
+                -1733
+            ],
+            "radius": 49,
+            "color": [
+                195,
+                70,
+                55
+            ]
+        },
+        {
+            "name": "auto_149",
+            "type": "sphere",
+            "center": [
+                1724,
+                -48,
+                -1259
+            ],
+            "radius": 40,
+            "color": [
+                53,
+                248,
+                195
+            ]
+        },
+        {
+            "name": "auto_150",
+            "type": "sphere",
+            "center": [
+                4028,
+                604,
+                1432
+            ],
+            "radius": 66,
+            "color": [
+                224,
+                124,
+                35
+            ]
+        },
+        {
+            "name": "auto_151",
+            "type": "sphere",
+            "center": [
+                2112,
+                157,
+                753
+            ],
+            "radius": 72,
+            "color": [
+                67,
+                103,
+                157
+            ]
+        },
+        {
+            "name": "auto_152",
+            "type": "sphere",
+            "center": [
+                1932,
+                219,
+                -1033
+            ],
+            "radius": 66,
+            "color": [
+                222,
+                147,
+                160
+            ]
+        },
+        {
+            "name": "auto_153",
+            "type": "sphere",
+            "center": [
+                2461,
+                258,
+                1052
+            ],
+            "radius": 31,
+            "color": [
+                67,
+                77,
+                59
+            ]
+        },
+        {
+            "name": "auto_154",
+            "type": "sphere",
+            "center": [
+                2102,
+                278,
+                1832
+            ],
+            "radius": 70,
+            "color": [
+                226,
+                123,
+                164
+            ]
+        },
+        {
+            "name": "auto_155",
+            "type": "sphere",
+            "center": [
+                2490,
+                -33,
+                -1429
+            ],
+            "radius": 63,
+            "color": [
+                212,
+                173,
+                223
+            ]
+        },
+        {
+            "name": "auto_156",
+            "type": "sphere",
+            "center": [
+                2901,
+                783,
+                -1804
+            ],
+            "radius": 24,
+            "color": [
+                165,
+                53,
+                213
+            ]
+        },
+        {
+            "name": "auto_157",
+            "type": "sphere",
+            "center": [
+                841,
+                88,
+                387
+            ],
+            "radius": 64,
+            "color": [
+                57,
+                255,
+                70
+            ]
+        },
+        {
+            "name": "auto_158",
+            "type": "sphere",
+            "center": [
+                4456,
+                -398,
+                -1350
+            ],
+            "radius": 54,
+            "color": [
+                65,
+                153,
+                100
+            ]
+        },
+        {
+            "name": "auto_159",
+            "type": "sphere",
+            "center": [
+                2028,
+                -475,
+                -1796
+            ],
+            "radius": 60,
+            "color": [
+                118,
+                137,
+                33
+            ]
+        },
+        {
+            "name": "auto_160",
+            "type": "sphere",
+            "center": [
+                4592,
+                358,
+                -985
+            ],
+            "radius": 46,
+            "color": [
+                81,
+                109,
+                239
+            ]
+        },
+        {
+            "name": "auto_161",
+            "type": "sphere",
+            "center": [
+                1943,
+                274,
+                -642
+            ],
+            "radius": 46,
+            "color": [
+                74,
+                108,
+                178
+            ]
+        },
+        {
+            "name": "auto_162",
+            "type": "sphere",
+            "center": [
+                926,
+                -420,
+                1863
+            ],
+            "radius": 20,
+            "color": [
+                68,
+                108,
+                84
+            ]
+        },
+        {
+            "name": "auto_163",
+            "type": "sphere",
+            "center": [
+                306,
+                535,
+                1548
+            ],
+            "radius": 44,
+            "color": [
+                26,
+                10,
+                252
+            ]
+        },
+        {
+            "name": "auto_164",
+            "type": "sphere",
+            "center": [
+                4451,
+                -406,
+                173
+            ],
+            "radius": 52,
+            "color": [
+                227,
+                92,
+                250
+            ]
+        },
+        {
+            "name": "auto_165",
+            "type": "sphere",
+            "center": [
+                633,
+                114,
+                1852
+            ],
+            "radius": 65,
+            "color": [
+                137,
+                242,
+                182
+            ]
+        },
+        {
+            "name": "auto_166",
+            "type": "sphere",
+            "center": [
+                3910,
+                -2,
+                -247
+            ],
+            "radius": 64,
+            "color": [
+                174,
+                184,
+                81
+            ]
+        },
+        {
+            "name": "auto_167",
+            "type": "sphere",
+            "center": [
+                4332,
+                979,
+                -1517
+            ],
+            "radius": 16,
+            "color": [
+                112,
+                170,
+                139
+            ]
+        },
+        {
+            "name": "auto_168",
+            "type": "sphere",
+            "center": [
+                2496,
+                258,
+                926
+            ],
+            "radius": 66,
+            "color": [
+                103,
+                60,
+                155
+            ]
+        },
+        {
+            "name": "auto_169",
+            "type": "sphere",
+            "center": [
+                4639,
+                -44,
+                -1198
+            ],
+            "radius": 45,
+            "color": [
+                207,
+                80,
+                168
+            ]
+        },
+        {
+            "name": "auto_170",
+            "type": "sphere",
+            "center": [
+                3977,
+                833,
+                -271
+            ],
+            "radius": 74,
+            "color": [
+                139,
+                41,
+                66
+            ]
+        },
+        {
+            "name": "auto_171",
+            "type": "sphere",
+            "center": [
+                308,
+                576,
+                1012
+            ],
+            "radius": 44,
+            "color": [
+                177,
+                207,
+                77
+            ]
+        },
+        {
+            "name": "auto_172",
+            "type": "sphere",
+            "center": [
+                1726,
+                -460,
+                -1604
+            ],
+            "radius": 28,
+            "color": [
+                131,
+                164,
+                87
+            ]
+        },
+        {
+            "name": "auto_173",
+            "type": "sphere",
+            "center": [
+                4730,
+                644,
+                1483
+            ],
+            "radius": 53,
+            "color": [
+                172,
+                163,
+                231
+            ]
+        },
+        {
+            "name": "auto_174",
+            "type": "sphere",
+            "center": [
+                3895,
+                575,
+                1961
+            ],
+            "radius": 71,
+            "color": [
+                108,
+                136,
+                156
+            ]
+        },
+        {
+            "name": "auto_175",
+            "type": "sphere",
+            "center": [
+                1019,
+                -20,
+                1129
+            ],
+            "radius": 58,
+            "color": [
+                26,
+                145,
+                38
+            ]
+        },
+        {
+            "name": "auto_176",
+            "type": "sphere",
+            "center": [
+                4098,
+                391,
+                -662
+            ],
+            "radius": 29,
+            "color": [
+                94,
+                7,
+                115
+            ]
+        },
+        {
+            "name": "auto_177",
+            "type": "sphere",
+            "center": [
+                1784,
+                317,
+                -1814
+            ],
+            "radius": 19,
+            "color": [
+                218,
+                123,
+                93
+            ]
+        },
+        {
+            "name": "auto_178",
+            "type": "sphere",
+            "center": [
+                352,
+                746,
+                -492
+            ],
+            "radius": 15,
+            "color": [
+                11,
+                103,
+                39
+            ]
+        },
+        {
+            "name": "auto_179",
+            "type": "sphere",
+            "center": [
+                2871,
+                91,
+                -1753
+            ],
+            "radius": 65,
+            "color": [
+                194,
+                7,
+                40
+            ]
+        },
+        {
+            "name": "auto_180",
+            "type": "sphere",
+            "center": [
+                1714,
+                447,
+                763
+            ],
+            "radius": 73,
+            "color": [
+                2,
+                155,
+                192
+            ]
+        },
+        {
+            "name": "auto_181",
+            "type": "sphere",
+            "center": [
+                399,
+                373,
+                -921
+            ],
+            "radius": 17,
+            "color": [
+                124,
+                149,
+                13
+            ]
+        },
+        {
+            "name": "auto_182",
+            "type": "sphere",
+            "center": [
+                4199,
+                415,
+                88
+            ],
+            "radius": 51,
+            "color": [
+                253,
+                42,
+                132
+            ]
+        },
+        {
+            "name": "auto_183",
+            "type": "sphere",
+            "center": [
+                3789,
+                -413,
+                360
+            ],
+            "radius": 60,
+            "color": [
+                15,
+                50,
+                112
+            ]
+        },
+        {
+            "name": "auto_184",
+            "type": "sphere",
+            "center": [
+                2637,
+                -253,
+                -318
+            ],
+            "radius": 66,
+            "color": [
+                131,
+                33,
+                140
+            ]
+        },
+        {
+            "name": "auto_185",
+            "type": "sphere",
+            "center": [
+                3598,
+                107,
+                -152
+            ],
+            "radius": 47,
+            "color": [
+                29,
+                26,
+                148
+            ]
+        },
+        {
+            "name": "auto_186",
+            "type": "sphere",
+            "center": [
+                1387,
+                -594,
+                186
+            ],
+            "radius": 23,
+            "color": [
+                82,
+                143,
+                126
+            ]
+        },
+        {
+            "name": "auto_187",
+            "type": "sphere",
+            "center": [
+                4393,
+                410,
+                213
+            ],
+            "radius": 64,
+            "color": [
+                79,
+                230,
+                59
+            ]
+        },
+        {
+            "name": "auto_188",
+            "type": "sphere",
+            "center": [
+                1524,
+                441,
+                -1604
+            ],
+            "radius": 62,
+            "color": [
+                161,
+                15,
+                97
+            ]
+        },
+        {
+            "name": "auto_189",
+            "type": "sphere",
+            "center": [
+                1533,
+                684,
+                364
+            ],
+            "radius": 21,
+            "color": [
+                48,
+                157,
+                91
+            ]
+        },
+        {
+            "name": "auto_190",
+            "type": "sphere",
+            "center": [
+                3455,
+                235,
+                1633
+            ],
+            "radius": 52,
+            "color": [
+                62,
+                176,
+                226
+            ]
+        },
+        {
+            "name": "auto_191",
+            "type": "sphere",
+            "center": [
+                1742,
+                617,
+                -1421
+            ],
+            "radius": 44,
+            "color": [
+                67,
+                120,
+                114
+            ]
+        },
+        {
+            "name": "auto_192",
+            "type": "sphere",
+            "center": [
+                4824,
+                -49,
+                1895
+            ],
+            "radius": 20,
+            "color": [
+                49,
+                221,
+                58
+            ]
+        },
+        {
+            "name": "auto_193",
+            "type": "sphere",
+            "center": [
+                4506,
+                -174,
+                716
+            ],
+            "radius": 55,
+            "color": [
+                214,
+                115,
+                66
+            ]
+        },
+        {
+            "name": "auto_194",
+            "type": "sphere",
+            "center": [
+                3654,
+                520,
+                -1241
+            ],
+            "radius": 59,
+            "color": [
+                118,
+                49,
+                61
+            ]
+        },
+        {
+            "name": "auto_195",
+            "type": "sphere",
+            "center": [
+                4063,
+                -147,
+                47
+            ],
+            "radius": 80,
+            "color": [
+                176,
+                13,
+                76
+            ]
+        },
+        {
+            "name": "auto_196",
+            "type": "sphere",
+            "center": [
+                3623,
+                690,
+                -1773
+            ],
+            "radius": 72,
+            "color": [
+                178,
+                139,
+                165
+            ]
+        },
+        {
+            "name": "auto_197",
+            "type": "sphere",
+            "center": [
+                2944,
+                -561,
+                1886
+            ],
+            "radius": 69,
+            "color": [
+                28,
+                76,
+                112
+            ]
+        },
+        {
+            "name": "auto_198",
+            "type": "sphere",
+            "center": [
+                4422,
+                371,
+                -1707
+            ],
+            "radius": 21,
+            "color": [
+                220,
+                166,
+                6
+            ]
+        },
+        {
+            "name": "auto_199",
+            "type": "sphere",
+            "center": [
+                1082,
+                -545,
+                796
+            ],
+            "radius": 56,
+            "color": [
+                231,
+                224,
+                227
+            ]
+        },
+        {
+            "name": "auto_200",
+            "type": "sphere",
+            "center": [
+                3889,
+                5,
+                -1050
+            ],
+            "radius": 40,
+            "color": [
+                172,
+                207,
+                105
+            ]
+        },
+        {
+            "name": "auto_201",
+            "type": "sphere",
+            "center": [
+                4082,
+                295,
+                -1714
+            ],
+            "radius": 47,
+            "color": [
+                156,
+                185,
+                79
+            ]
+        },
+        {
+            "name": "auto_202",
+            "type": "sphere",
+            "center": [
+                4445,
+                640,
+                1412
+            ],
+            "radius": 16,
+            "color": [
+                10,
+                84,
+                56
+            ]
+        },
+        {
+            "name": "auto_203",
+            "type": "sphere",
+            "center": [
+                3657,
+                516,
+                578
+            ],
+            "radius": 58,
+            "color": [
+                206,
+                133,
+                230
+            ]
+        },
+        {
+            "name": "auto_204",
+            "type": "sphere",
+            "center": [
+                987,
+                -458,
+                1632
+            ],
+            "radius": 54,
+            "color": [
+                232,
+                135,
+                51
+            ]
+        },
+        {
+            "name": "auto_205",
+            "type": "sphere",
+            "center": [
+                3677,
+                -619,
+                1987
+            ],
+            "radius": 80,
+            "color": [
+                58,
+                46,
+                38
+            ]
+        },
+        {
+            "name": "auto_206",
+            "type": "sphere",
+            "center": [
+                483,
+                285,
+                1650
+            ],
+            "radius": 67,
+            "color": [
+                59,
+                234,
+                174
+            ]
+        },
+        {
+            "name": "auto_207",
+            "type": "sphere",
+            "center": [
+                4217,
+                -141,
+                -1696
+            ],
+            "radius": 61,
+            "color": [
+                227,
+                140,
+                94
+            ]
+        },
+        {
+            "name": "auto_208",
+            "type": "sphere",
+            "center": [
+                725,
+                758,
+                -467
+            ],
+            "radius": 74,
+            "color": [
+                139,
+                193,
+                171
+            ]
+        },
+        {
+            "name": "auto_209",
+            "type": "sphere",
+            "center": [
+                2285,
+                -26,
+                288
+            ],
+            "radius": 20,
+            "color": [
+                160,
+                161,
+                1
+            ]
+        },
+        {
+            "name": "auto_210",
+            "type": "sphere",
+            "center": [
+                2835,
+                24,
+                1672
+            ],
+            "radius": 13,
+            "color": [
+                172,
+                39,
+                144
+            ]
+        },
+        {
+            "name": "auto_211",
+            "type": "sphere",
+            "center": [
+                4471,
+                -486,
+                1591
+            ],
+            "radius": 49,
+            "color": [
+                39,
+                86,
+                126
+            ]
+        },
+        {
+            "name": "auto_212",
+            "type": "sphere",
+            "center": [
+                4415,
+                525,
+                1000
+            ],
+            "radius": 61,
+            "color": [
+                119,
+                254,
+                57
+            ]
+        },
+        {
+            "name": "auto_213",
+            "type": "sphere",
+            "center": [
+                2395,
+                210,
+                576
+            ],
+            "radius": 64,
+            "color": [
+                120,
+                52,
+                204
+            ]
+        },
+        {
+            "name": "auto_214",
+            "type": "sphere",
+            "center": [
+                3837,
+                691,
+                988
+            ],
+            "radius": 26,
+            "color": [
+                161,
+                199,
+                227
+            ]
+        },
+        {
+            "name": "auto_215",
+            "type": "sphere",
+            "center": [
+                2679,
+                538,
+                1719
+            ],
+            "radius": 25,
+            "color": [
+                73,
+                21,
+                13
+            ]
+        },
+        {
+            "name": "auto_216",
+            "type": "sphere",
+            "center": [
+                1485,
+                228,
+                -886
+            ],
+            "radius": 45,
+            "color": [
+                37,
+                47,
+                207
+            ]
+        },
+        {
+            "name": "auto_217",
+            "type": "sphere",
+            "center": [
+                2218,
+                22,
+                565
+            ],
+            "radius": 75,
+            "color": [
+                163,
+                43,
+                80
+            ]
+        },
+        {
+            "name": "auto_218",
+            "type": "sphere",
+            "center": [
+                1730,
+                -419,
+                934
+            ],
+            "radius": 76,
+            "color": [
+                244,
+                178,
+                243
+            ]
+        },
+        {
+            "name": "auto_219",
+            "type": "sphere",
+            "center": [
+                878,
+                -297,
+                99
+            ],
+            "radius": 61,
+            "color": [
+                131,
+                149,
+                172
+            ]
+        },
+        {
+            "name": "auto_220",
+            "type": "sphere",
+            "center": [
+                2747,
+                154,
+                448
+            ],
+            "radius": 34,
+            "color": [
+                13,
+                201,
+                96
+            ]
+        },
+        {
+            "name": "auto_221",
+            "type": "sphere",
+            "center": [
+                1085,
+                759,
+                -1520
+            ],
+            "radius": 28,
+            "color": [
+                208,
+                148,
+                218
+            ]
+        },
+        {
+            "name": "auto_222",
+            "type": "sphere",
+            "center": [
+                2304,
+                -481,
+                -1473
+            ],
+            "radius": 15,
+            "color": [
+                16,
+                195,
+                84
+            ]
+        },
+        {
+            "name": "auto_223",
+            "type": "sphere",
+            "center": [
+                3472,
+                632,
+                1322
+            ],
+            "radius": 42,
+            "color": [
+                221,
+                189,
+                122
+            ]
+        },
+        {
+            "name": "auto_224",
+            "type": "sphere",
+            "center": [
+                398,
+                -377,
+                1626
+            ],
+            "radius": 10,
+            "color": [
+                140,
+                18,
+                16
+            ]
+        },
+        {
+            "name": "auto_225",
+            "type": "sphere",
+            "center": [
+                4705,
+                478,
+                599
+            ],
+            "radius": 44,
+            "color": [
+                243,
+                176,
+                189
+            ]
+        },
+        {
+            "name": "auto_226",
+            "type": "sphere",
+            "center": [
+                668,
+                584,
+                65
+            ],
+            "radius": 24,
+            "color": [
+                181,
+                12,
+                202
+            ]
+        },
+        {
+            "name": "auto_227",
+            "type": "sphere",
+            "center": [
+                4465,
+                900,
+                780
+            ],
+            "radius": 66,
+            "color": [
+                52,
+                2,
+                37
+            ]
+        },
+        {
+            "name": "auto_228",
+            "type": "sphere",
+            "center": [
+                4675,
+                -536,
+                428
+            ],
+            "radius": 58,
+            "color": [
+                221,
+                17,
+                54
+            ]
+        },
+        {
+            "name": "auto_229",
+            "type": "sphere",
+            "center": [
+                4833,
+                923,
+                -1922
+            ],
+            "radius": 47,
+            "color": [
+                89,
+                152,
+                211
+            ]
+        },
+        {
+            "name": "auto_230",
+            "type": "sphere",
+            "center": [
+                405,
+                686,
+                1724
+            ],
+            "radius": 31,
+            "color": [
+                252,
+                195,
+                29
+            ]
+        },
+        {
+            "name": "auto_231",
+            "type": "sphere",
+            "center": [
+                2761,
+                799,
+                1680
+            ],
+            "radius": 72,
+            "color": [
+                56,
+                53,
+                89
+            ]
+        },
+        {
+            "name": "auto_232",
+            "type": "sphere",
+            "center": [
+                3613,
+                668,
+                640
+            ],
+            "radius": 17,
+            "color": [
+                114,
+                199,
+                35
+            ]
+        },
+        {
+            "name": "auto_233",
+            "type": "sphere",
+            "center": [
+                2307,
+                -550,
+                463
+            ],
+            "radius": 34,
+            "color": [
+                109,
+                197,
+                129
+            ]
+        },
+        {
+            "name": "auto_234",
+            "type": "sphere",
+            "center": [
+                3402,
+                -206,
+                -1203
+            ],
+            "radius": 72,
+            "color": [
+                122,
+                34,
+                55
+            ]
+        },
+        {
+            "name": "auto_235",
+            "type": "sphere",
+            "center": [
+                4636,
+                929,
+                -1125
+            ],
+            "radius": 38,
+            "color": [
+                161,
+                204,
+                21
+            ]
+        },
+        {
+            "name": "auto_236",
+            "type": "sphere",
+            "center": [
+                384,
+                820,
+                342
+            ],
+            "radius": 74,
+            "color": [
+                89,
+                212,
+                165
+            ]
+        },
+        {
+            "name": "auto_237",
+            "type": "sphere",
+            "center": [
+                2035,
+                373,
+                1830
+            ],
+            "radius": 27,
+            "color": [
+                26,
+                62,
+                2
+            ]
+        },
+        {
+            "name": "auto_238",
+            "type": "sphere",
+            "center": [
+                3431,
+                298,
+                -58
+            ],
+            "radius": 15,
+            "color": [
+                109,
+                238,
+                185
+            ]
+        },
+        {
+            "name": "auto_239",
+            "type": "sphere",
+            "center": [
+                1872,
+                -681,
+                1194
+            ],
+            "radius": 19,
+            "color": [
+                59,
+                147,
+                100
+            ]
+        },
+        {
+            "name": "auto_240",
+            "type": "sphere",
+            "center": [
+                1722,
+                -535,
+                -1164
+            ],
+            "radius": 34,
+            "color": [
+                44,
+                235,
+                101
+            ]
+        },
+        {
+            "name": "auto_241",
+            "type": "sphere",
+            "center": [
+                723,
+                915,
+                -1515
+            ],
+            "radius": 43,
+            "color": [
+                244,
+                119,
+                97
+            ]
+        },
+        {
+            "name": "auto_242",
+            "type": "sphere",
+            "center": [
+                1355,
+                367,
+                612
+            ],
+            "radius": 25,
+            "color": [
+                220,
+                247,
+                15
+            ]
+        },
+        {
+            "name": "auto_243",
+            "type": "sphere",
+            "center": [
+                2030,
+                -449,
+                -1456
+            ],
+            "radius": 14,
+            "color": [
+                189,
+                64,
+                145
+            ]
+        },
+        {
+            "name": "auto_244",
+            "type": "sphere",
+            "center": [
+                1469,
+                970,
+                -1881
+            ],
+            "radius": 45,
+            "color": [
+                231,
+                168,
+                11
+            ]
+        },
+        {
+            "name": "auto_245",
+            "type": "sphere",
+            "center": [
+                2637,
+                646,
+                -147
+            ],
+            "radius": 62,
+            "color": [
+                136,
+                62,
+                7
+            ]
+        },
+        {
+            "name": "auto_246",
+            "type": "sphere",
+            "center": [
+                2445,
+                727,
+                489
+            ],
+            "radius": 29,
+            "color": [
+                101,
+                10,
+                10
+            ]
+        },
+        {
+            "name": "auto_247",
+            "type": "sphere",
+            "center": [
+                3362,
+                -479,
+                -1449
+            ],
+            "radius": 40,
+            "color": [
+                130,
+                134,
+                87
+            ]
+        },
+        {
+            "name": "auto_248",
+            "type": "sphere",
+            "center": [
+                4519,
+                -521,
+                835
+            ],
+            "radius": 36,
+            "color": [
+                188,
+                195,
+                45
+            ]
+        },
+        {
+            "name": "auto_249",
+            "type": "sphere",
+            "center": [
+                2420,
+                793,
+                -1560
+            ],
+            "radius": 13,
+            "color": [
+                186,
+                164,
+                160
+            ]
+        },
+        {
+            "name": "auto_250",
+            "type": "sphere",
+            "center": [
+                4659,
+                675,
+                869
+            ],
+            "radius": 14,
+            "color": [
+                106,
+                118,
+                67
+            ]
+        },
+        {
+            "name": "auto_251",
+            "type": "sphere",
+            "center": [
+                849,
+                258,
+                1565
+            ],
+            "radius": 48,
+            "color": [
+                55,
+                110,
+                126
+            ]
+        },
+        {
+            "name": "auto_252",
+            "type": "sphere",
+            "center": [
+                1922,
+                -105,
+                -1502
+            ],
+            "radius": 70,
+            "color": [
+                51,
+                195,
+                48
+            ]
+        },
+        {
+            "name": "auto_253",
+            "type": "sphere",
+            "center": [
+                2495,
+                882,
+                792
+            ],
+            "radius": 54,
+            "color": [
+                144,
+                87,
+                8
+            ]
+        },
+        {
+            "name": "auto_254",
+            "type": "sphere",
+            "center": [
+                1059,
+                -518,
+                661
+            ],
+            "radius": 41,
+            "color": [
+                137,
+                114,
+                210
+            ]
+        },
+        {
+            "name": "auto_255",
+            "type": "sphere",
+            "center": [
+                4098,
+                679,
+                -248
+            ],
+            "radius": 35,
+            "color": [
+                45,
+                34,
+                201
+            ]
+        },
+        {
+            "name": "auto_256",
+            "type": "sphere",
+            "center": [
+                1743,
+                636,
+                508
+            ],
+            "radius": 65,
+            "color": [
+                35,
+                186,
+                226
+            ]
+        },
+        {
+            "name": "auto_257",
+            "type": "sphere",
+            "center": [
+                2831,
+                956,
+                334
+            ],
+            "radius": 15,
+            "color": [
+                78,
+                204,
+                211
+            ]
+        },
+        {
+            "name": "auto_258",
+            "type": "sphere",
+            "center": [
+                1991,
+                688,
+                625
+            ],
+            "radius": 12,
+            "color": [
+                145,
+                233,
+                20
+            ]
+        },
+        {
+            "name": "auto_259",
+            "type": "sphere",
+            "center": [
+                1354,
+                211,
+                -761
+            ],
+            "radius": 71,
+            "color": [
+                200,
+                151,
+                254
+            ]
+        },
+        {
+            "name": "auto_260",
+            "type": "sphere",
+            "center": [
+                1637,
+                136,
+                1288
+            ],
+            "radius": 10,
+            "color": [
+                21,
+                8,
+                90
+            ]
+        },
+        {
+            "name": "auto_261",
+            "type": "sphere",
+            "center": [
+                834,
+                551,
+                -1326
+            ],
+            "radius": 37,
+            "color": [
+                156,
+                64,
+                58
+            ]
+        },
+        {
+            "name": "auto_262",
+            "type": "sphere",
+            "center": [
+                3457,
+                984,
+                -1862
+            ],
+            "radius": 45,
+            "color": [
+                218,
+                70,
+                224
+            ]
+        },
+        {
+            "name": "auto_263",
+            "type": "sphere",
+            "center": [
+                1120,
+                8,
+                -1601
+            ],
+            "radius": 71,
+            "color": [
+                126,
+                206,
+                55
+            ]
+        },
+        {
+            "name": "auto_264",
+            "type": "sphere",
+            "center": [
+                3765,
+                1000,
+                -473
+            ],
+            "radius": 29,
+            "color": [
+                137,
+                101,
+                132
+            ]
+        },
+        {
+            "name": "auto_265",
+            "type": "sphere",
+            "center": [
+                380,
+                -213,
+                1422
+            ],
+            "radius": 68,
+            "color": [
+                127,
+                46,
+                83
+            ]
+        },
+        {
+            "name": "auto_266",
+            "type": "sphere",
+            "center": [
+                4185,
+                501,
+                1860
+            ],
+            "radius": 18,
+            "color": [
+                67,
+                94,
+                142
+            ]
+        },
+        {
+            "name": "auto_267",
+            "type": "sphere",
+            "center": [
+                4717,
+                -92,
+                1320
+            ],
+            "radius": 76,
+            "color": [
+                91,
+                221,
+                229
+            ]
+        },
+        {
+            "name": "auto_268",
+            "type": "sphere",
+            "center": [
+                4773,
+                234,
+                93
+            ],
+            "radius": 50,
+            "color": [
+                150,
+                103,
+                110
+            ]
+        },
+        {
+            "name": "auto_269",
+            "type": "sphere",
+            "center": [
+                586,
+                -625,
+                -1480
+            ],
+            "radius": 61,
+            "color": [
+                249,
+                43,
+                26
+            ]
+        },
+        {
+            "name": "auto_270",
+            "type": "sphere",
+            "center": [
+                941,
+                763,
+                943
+            ],
+            "radius": 52,
+            "color": [
+                39,
+                109,
+                58
+            ]
+        },
+        {
+            "name": "auto_271",
+            "type": "sphere",
+            "center": [
+                1094,
+                343,
+                1540
+            ],
+            "radius": 20,
+            "color": [
+                106,
+                133,
+                246
+            ]
+        },
+        {
+            "name": "auto_272",
+            "type": "sphere",
+            "center": [
+                4236,
+                573,
+                1073
+            ],
+            "radius": 17,
+            "color": [
+                123,
+                37,
+                111
+            ]
+        },
+        {
+            "name": "auto_273",
+            "type": "sphere",
+            "center": [
+                3162,
+                681,
+                1409
+            ],
+            "radius": 35,
+            "color": [
+                6,
+                222,
+                16
+            ]
+        },
+        {
+            "name": "auto_274",
+            "type": "sphere",
+            "center": [
+                4922,
+                827,
+                1637
+            ],
+            "radius": 40,
+            "color": [
+                237,
+                10,
+                219
+            ]
+        },
+        {
+            "name": "auto_275",
+            "type": "sphere",
+            "center": [
+                4732,
+                719,
+                79
+            ],
+            "radius": 27,
+            "color": [
+                95,
+                117,
+                208
+            ]
+        },
+        {
+            "name": "auto_276",
+            "type": "sphere",
+            "center": [
+                2967,
+                542,
+                -999
+            ],
+            "radius": 35,
+            "color": [
+                208,
+                61,
+                65
+            ]
+        },
+        {
+            "name": "auto_277",
+            "type": "sphere",
+            "center": [
+                4295,
+                149,
+                474
+            ],
+            "radius": 23,
+            "color": [
+                219,
+                86,
+                44
+            ]
+        },
+        {
+            "name": "auto_278",
+            "type": "sphere",
+            "center": [
+                4527,
+                780,
+                1604
+            ],
+            "radius": 71,
+            "color": [
+                60,
+                73,
+                105
+            ]
+        },
+        {
+            "name": "auto_279",
+            "type": "sphere",
+            "center": [
+                801,
+                411,
+                -1264
+            ],
+            "radius": 28,
+            "color": [
+                108,
+                230,
+                197
+            ]
+        },
+        {
+            "name": "auto_280",
+            "type": "sphere",
+            "center": [
+                1318,
+                -365,
+                1892
+            ],
+            "radius": 65,
+            "color": [
+                27,
+                125,
+                1
+            ]
+        },
+        {
+            "name": "auto_281",
+            "type": "sphere",
+            "center": [
+                1162,
+                -647,
+                -424
+            ],
+            "radius": 58,
+            "color": [
+                1,
+                8,
+                157
+            ]
+        },
+        {
+            "name": "auto_282",
+            "type": "sphere",
+            "center": [
+                3147,
+                -486,
+                168
+            ],
+            "radius": 71,
+            "color": [
+                170,
+                48,
+                130
+            ]
+        },
+        {
+            "name": "auto_283",
+            "type": "sphere",
+            "center": [
+                2066,
+                381,
+                -627
+            ],
+            "radius": 33,
+            "color": [
+                244,
+                210,
+                194
+            ]
+        },
+        {
+            "name": "auto_284",
+            "type": "sphere",
+            "center": [
+                4881,
+                265,
+                502
+            ],
+            "radius": 28,
+            "color": [
+                39,
+                14,
+                120
+            ]
+        },
+        {
+            "name": "auto_285",
+            "type": "sphere",
+            "center": [
+                4555,
+                -438,
+                -570
+            ],
+            "radius": 57,
+            "color": [
+                228,
+                239,
+                83
+            ]
+        },
+        {
+            "name": "auto_286",
+            "type": "sphere",
+            "center": [
+                4004,
+                796,
+                -369
+            ],
+            "radius": 42,
+            "color": [
+                252,
+                185,
+                40
+            ]
+        },
+        {
+            "name": "auto_287",
+            "type": "sphere",
+            "center": [
+                4158,
+                301,
+                -1446
+            ],
+            "radius": 33,
+            "color": [
+                154,
+                194,
+                47
+            ]
+        },
+        {
+            "name": "auto_288",
+            "type": "sphere",
+            "center": [
+                971,
+                -214,
+                -80
+            ],
+            "radius": 73,
+            "color": [
+                199,
+                175,
+                5
+            ]
+        },
+        {
+            "name": "auto_289",
+            "type": "sphere",
+            "center": [
+                4593,
+                -575,
+                -846
+            ],
+            "radius": 73,
+            "color": [
+                120,
+                29,
+                78
+            ]
+        },
+        {
+            "name": "auto_290",
+            "type": "sphere",
+            "center": [
+                4156,
+                -411,
+                898
+            ],
+            "radius": 19,
+            "color": [
+                19,
+                130,
+                216
+            ]
+        },
+        {
+            "name": "auto_291",
+            "type": "sphere",
+            "center": [
+                3538,
+                81,
+                -639
+            ],
+            "radius": 57,
+            "color": [
+                40,
+                102,
+                208
+            ]
+        },
+        {
+            "name": "auto_292",
+            "type": "sphere",
+            "center": [
+                4597,
+                -7,
+                -1945
+            ],
+            "radius": 80,
+            "color": [
+                196,
+                242,
+                59
+            ]
+        },
+        {
+            "name": "auto_293",
+            "type": "sphere",
+            "center": [
+                2274,
+                -158,
+                -288
+            ],
+            "radius": 77,
+            "color": [
+                96,
+                70,
+                198
+            ]
+        },
+        {
+            "name": "auto_294",
+            "type": "sphere",
+            "center": [
+                3716,
+                737,
+                -1675
+            ],
+            "radius": 28,
+            "color": [
+                86,
+                49,
+                4
+            ]
+        },
+        {
+            "name": "auto_295",
+            "type": "sphere",
+            "center": [
+                2271,
+                892,
+                -1202
+            ],
+            "radius": 16,
+            "color": [
+                225,
+                47,
+                58
+            ]
+        },
+        {
+            "name": "auto_296",
+            "type": "sphere",
+            "center": [
+                4802,
+                -349,
+                -476
+            ],
+            "radius": 40,
+            "color": [
+                214,
+                242,
+                16
+            ]
+        },
+        {
+            "name": "auto_297",
+            "type": "sphere",
+            "center": [
+                1898,
+                -130,
+                -395
+            ],
+            "radius": 65,
+            "color": [
+                203,
+                255,
+                192
+            ]
+        },
+        {
+            "name": "auto_298",
+            "type": "sphere",
+            "center": [
+                1078,
+                -225,
+                -650
+            ],
+            "radius": 14,
+            "color": [
+                91,
+                65,
+                125
+            ]
+        },
+        {
+            "name": "auto_299",
+            "type": "sphere",
+            "center": [
+                2374,
+                451,
+                -1707
+            ],
+            "radius": 40,
+            "color": [
+                16,
+                239,
+                214
+            ]
+        },
+        {
+            "name": "auto_300",
+            "type": "sphere",
+            "center": [
+                4078,
+                991,
+                -1921
+            ],
+            "radius": 71,
+            "color": [
+                154,
+                56,
+                218
+            ]
+        },
+        {
+            "name": "auto_301",
+            "type": "sphere",
+            "center": [
+                3960,
+                65,
+                994
+            ],
+            "radius": 80,
+            "color": [
+                113,
+                169,
+                128
+            ]
+        },
+        {
+            "name": "auto_302",
+            "type": "sphere",
+            "center": [
+                863,
+                28,
+                1830
+            ],
+            "radius": 77,
+            "color": [
+                193,
+                136,
+                240
+            ]
+        },
+        {
+            "name": "auto_303",
+            "type": "sphere",
+            "center": [
+                432,
+                -34,
+                -1035
+            ],
+            "radius": 52,
+            "color": [
+                249,
+                222,
+                103
+            ]
+        },
+        {
+            "name": "auto_304",
+            "type": "sphere",
+            "center": [
+                507,
+                -536,
+                1304
+            ],
+            "radius": 19,
+            "color": [
+                227,
+                13,
+                82
+            ]
+        },
+        {
+            "name": "auto_305",
+            "type": "sphere",
+            "center": [
+                3464,
+                -236,
+                1847
+            ],
+            "radius": 76,
+            "color": [
+                14,
+                190,
+                90
+            ]
+        },
+        {
+            "name": "auto_306",
+            "type": "sphere",
+            "center": [
+                4695,
+                -231,
+                -946
+            ],
+            "radius": 34,
+            "color": [
+                76,
+                20,
+                145
+            ]
+        },
+        {
+            "name": "auto_307",
+            "type": "sphere",
+            "center": [
+                3292,
+                701,
+                -1149
+            ],
+            "radius": 22,
+            "color": [
+                4,
+                165,
+                242
+            ]
+        },
+        {
+            "name": "auto_308",
+            "type": "sphere",
+            "center": [
+                2345,
+                421,
+                -1821
+            ],
+            "radius": 23,
+            "color": [
+                146,
+                41,
+                240
+            ]
+        },
+        {
+            "name": "auto_309",
+            "type": "sphere",
+            "center": [
+                1642,
+                -690,
+                -603
+            ],
+            "radius": 17,
+            "color": [
+                151,
+                42,
+                131
+            ]
+        },
+        {
+            "name": "auto_310",
+            "type": "sphere",
+            "center": [
+                1079,
+                -472,
+                -1674
+            ],
+            "radius": 28,
+            "color": [
+                174,
+                197,
+                137
+            ]
+        },
+        {
+            "name": "auto_311",
+            "type": "sphere",
+            "center": [
+                2914,
+                37,
+                337
+            ],
+            "radius": 77,
+            "color": [
+                208,
+                50,
+                202
+            ]
+        },
+        {
+            "name": "auto_312",
+            "type": "sphere",
+            "center": [
+                301,
+                792,
+                884
+            ],
+            "radius": 68,
+            "color": [
+                136,
+                175,
+                76
+            ]
+        },
+        {
+            "name": "auto_313",
+            "type": "sphere",
+            "center": [
+                1104,
+                141,
+                -1786
+            ],
+            "radius": 30,
+            "color": [
+                184,
+                210,
+                155
+            ]
+        },
+        {
+            "name": "auto_314",
+            "type": "sphere",
+            "center": [
+                986,
+                970,
+                -743
+            ],
+            "radius": 24,
+            "color": [
+                241,
+                82,
+                255
+            ]
+        },
+        {
+            "name": "auto_315",
+            "type": "sphere",
+            "center": [
+                926,
+                73,
+                457
+            ],
+            "radius": 70,
+            "color": [
+                168,
+                135,
+                105
+            ]
+        },
+        {
+            "name": "auto_316",
+            "type": "sphere",
+            "center": [
+                2683,
+                -647,
+                613
+            ],
+            "radius": 38,
+            "color": [
+                199,
+                19,
+                82
+            ]
+        },
+        {
+            "name": "auto_317",
+            "type": "sphere",
+            "center": [
+                531,
+                247,
+                761
+            ],
+            "radius": 31,
+            "color": [
+                136,
+                11,
+                68
+            ]
+        },
+        {
+            "name": "auto_318",
+            "type": "sphere",
+            "center": [
+                3621,
+                706,
+                -1056
+            ],
+            "radius": 38,
+            "color": [
+                174,
+                131,
+                189
+            ]
+        },
+        {
+            "name": "auto_319",
+            "type": "sphere",
+            "center": [
+                3219,
+                115,
+                1984
+            ],
+            "radius": 22,
+            "color": [
+                31,
+                189,
+                190
+            ]
+        },
+        {
+            "name": "auto_320",
+            "type": "sphere",
+            "center": [
+                958,
+                95,
+                -1571
+            ],
+            "radius": 52,
+            "color": [
+                25,
+                171,
+                57
+            ]
+        },
+        {
+            "name": "auto_321",
+            "type": "sphere",
+            "center": [
+                3375,
+                30,
+                -1948
+            ],
+            "radius": 51,
+            "color": [
+                80,
+                78,
+                237
+            ]
+        },
+        {
+            "name": "auto_322",
+            "type": "sphere",
+            "center": [
+                4015,
+                488,
+                1211
+            ],
+            "radius": 76,
+            "color": [
+                61,
+                95,
+                203
+            ]
+        },
+        {
+            "name": "auto_323",
+            "type": "sphere",
+            "center": [
+                3924,
+                613,
+                1943
+            ],
+            "radius": 44,
+            "color": [
+                201,
+                58,
+                180
+            ]
+        },
+        {
+            "name": "auto_324",
+            "type": "sphere",
+            "center": [
+                1360,
+                -312,
+                1142
+            ],
+            "radius": 46,
+            "color": [
+                54,
+                69,
+                129
+            ]
+        },
+        {
+            "name": "auto_325",
+            "type": "sphere",
+            "center": [
+                4115,
+                923,
+                -214
+            ],
+            "radius": 75,
+            "color": [
+                244,
+                134,
+                165
+            ]
+        },
+        {
+            "name": "auto_326",
+            "type": "sphere",
+            "center": [
+                2144,
+                -21,
+                143
+            ],
+            "radius": 38,
+            "color": [
+                48,
+                162,
+                103
+            ]
+        },
+        {
+            "name": "auto_327",
+            "type": "sphere",
+            "center": [
+                1449,
+                755,
+                -743
+            ],
+            "radius": 54,
+            "color": [
+                238,
+                139,
+                230
+            ]
+        },
+        {
+            "name": "auto_328",
+            "type": "sphere",
+            "center": [
+                4953,
+                368,
+                143
+            ],
+            "radius": 37,
+            "color": [
+                27,
+                155,
+                92
+            ]
+        },
+        {
+            "name": "auto_329",
+            "type": "sphere",
+            "center": [
+                454,
+                258,
+                47
+            ],
+            "radius": 51,
+            "color": [
+                182,
+                48,
+                107
+            ]
+        },
+        {
+            "name": "auto_330",
+            "type": "sphere",
+            "center": [
+                3927,
+                -283,
+                -1657
+            ],
+            "radius": 38,
+            "color": [
+                225,
+                85,
+                74
+            ]
+        },
+        {
+            "name": "auto_331",
+            "type": "sphere",
+            "center": [
+                3994,
+                745,
+                -1826
+            ],
+            "radius": 43,
+            "color": [
+                58,
+                140,
+                232
+            ]
+        },
+        {
+            "name": "auto_332",
+            "type": "sphere",
+            "center": [
+                2628,
+                626,
+                1410
+            ],
+            "radius": 53,
+            "color": [
+                215,
+                197,
+                154
+            ]
+        },
+        {
+            "name": "auto_333",
+            "type": "sphere",
+            "center": [
+                1489,
+                856,
+                901
+            ],
+            "radius": 11,
+            "color": [
+                31,
+                156,
+                146
+            ]
+        },
+        {
+            "name": "auto_334",
+            "type": "sphere",
+            "center": [
+                4400,
+                529,
+                -967
+            ],
+            "radius": 46,
+            "color": [
+                116,
+                107,
+                164
+            ]
+        },
+        {
+            "name": "auto_335",
+            "type": "sphere",
+            "center": [
+                3391,
+                -344,
+                1082
+            ],
+            "radius": 56,
+            "color": [
+                41,
+                237,
+                208
+            ]
+        },
+        {
+            "name": "auto_336",
+            "type": "sphere",
+            "center": [
+                3085,
+                698,
+                -1741
+            ],
+            "radius": 75,
+            "color": [
+                169,
+                13,
+                69
+            ]
+        },
+        {
+            "name": "auto_337",
+            "type": "sphere",
+            "center": [
+                2389,
+                -646,
+                1194
+            ],
+            "radius": 51,
+            "color": [
+                93,
+                27,
+                34
+            ]
+        },
+        {
+            "name": "auto_338",
+            "type": "sphere",
+            "center": [
+                1269,
+                931,
+                -1893
+            ],
+            "radius": 27,
+            "color": [
+                206,
+                73,
+                190
+            ]
+        },
+        {
+            "name": "auto_339",
+            "type": "sphere",
+            "center": [
+                1425,
+                -76,
+                -514
+            ],
+            "radius": 57,
+            "color": [
+                26,
+                103,
+                63
+            ]
+        },
+        {
+            "name": "auto_340",
+            "type": "sphere",
+            "center": [
+                2345,
+                235,
+                50
+            ],
+            "radius": 80,
+            "color": [
+                159,
+                147,
+                101
+            ]
+        },
+        {
+            "name": "auto_341",
+            "type": "sphere",
+            "center": [
+                3880,
+                -295,
+                648
+            ],
+            "radius": 37,
+            "color": [
+                209,
+                8,
+                201
+            ]
+        },
+        {
+            "name": "auto_342",
+            "type": "sphere",
+            "center": [
+                2254,
+                858,
+                -1425
+            ],
+            "radius": 19,
+            "color": [
+                7,
+                201,
+                108
+            ]
+        },
+        {
+            "name": "auto_343",
+            "type": "sphere",
+            "center": [
+                2215,
+                393,
+                1001
+            ],
+            "radius": 48,
+            "color": [
+                129,
+                237,
+                104
+            ]
+        },
+        {
+            "name": "auto_344",
+            "type": "sphere",
+            "center": [
+                3962,
+                -588,
+                -740
+            ],
+            "radius": 30,
+            "color": [
+                181,
+                119,
+                154
+            ]
+        },
+        {
+            "name": "auto_345",
+            "type": "sphere",
+            "center": [
+                3931,
+                754,
+                1515
+            ],
+            "radius": 73,
+            "color": [
+                148,
+                231,
+                255
+            ]
+        },
+        {
+            "name": "auto_346",
+            "type": "sphere",
+            "center": [
+                332,
+                -538,
+                -7
+            ],
+            "radius": 74,
+            "color": [
+                179,
+                152,
+                136
+            ]
+        },
+        {
+            "name": "auto_347",
+            "type": "sphere",
+            "center": [
+                1971,
+                879,
+                -904
+            ],
+            "radius": 71,
+            "color": [
+                60,
+                228,
+                199
+            ]
+        },
+        {
+            "name": "auto_348",
+            "type": "sphere",
+            "center": [
+                669,
+                246,
+                -1382
+            ],
+            "radius": 69,
+            "color": [
+                120,
+                253,
+                93
+            ]
+        },
+        {
+            "name": "auto_349",
+            "type": "sphere",
+            "center": [
+                1161,
+                -445,
+                -1172
+            ],
+            "radius": 11,
+            "color": [
+                241,
+                103,
+                58
+            ]
+        },
+        {
+            "name": "auto_350",
+            "type": "sphere",
+            "center": [
+                1649,
+                167,
+                -1174
+            ],
+            "radius": 43,
+            "color": [
+                150,
+                244,
+                102
+            ]
+        },
+        {
+            "name": "auto_351",
+            "type": "sphere",
+            "center": [
+                1732,
+                -124,
+                1441
+            ],
+            "radius": 26,
+            "color": [
+                246,
+                237,
+                155
+            ]
+        },
+        {
+            "name": "auto_352",
+            "type": "sphere",
+            "center": [
+                3591,
+                269,
+                956
+            ],
+            "radius": 24,
+            "color": [
+                215,
+                60,
+                234
+            ]
+        },
+        {
+            "name": "auto_353",
+            "type": "sphere",
+            "center": [
+                4999,
+                985,
+                304
+            ],
+            "radius": 37,
+            "color": [
+                78,
+                145,
+                50
+            ]
+        },
+        {
+            "name": "auto_354",
+            "type": "sphere",
+            "center": [
+                2982,
+                -518,
+                -1815
+            ],
+            "radius": 25,
+            "color": [
+                183,
+                130,
+                22
+            ]
+        },
+        {
+            "name": "auto_355",
+            "type": "sphere",
+            "center": [
+                2300,
+                877,
+                561
+            ],
+            "radius": 17,
+            "color": [
+                48,
+                233,
+                16
+            ]
+        },
+        {
+            "name": "auto_356",
+            "type": "sphere",
+            "center": [
+                4550,
+                -644,
+                35
+            ],
+            "radius": 56,
+            "color": [
+                70,
+                147,
+                44
+            ]
+        },
+        {
+            "name": "auto_357",
+            "type": "sphere",
+            "center": [
+                4777,
+                721,
+                259
+            ],
+            "radius": 63,
+            "color": [
+                84,
+                187,
+                114
+            ]
+        },
+        {
+            "name": "auto_358",
+            "type": "sphere",
+            "center": [
+                2888,
+                -630,
+                -1259
+            ],
+            "radius": 25,
+            "color": [
+                227,
+                50,
+                24
+            ]
+        },
+        {
+            "name": "auto_359",
+            "type": "sphere",
+            "center": [
+                3409,
+                276,
+                -1661
+            ],
+            "radius": 65,
+            "color": [
+                89,
+                31,
+                50
+            ]
+        },
+        {
+            "name": "auto_360",
+            "type": "sphere",
+            "center": [
+                3333,
+                -515,
+                1498
+            ],
+            "radius": 38,
+            "color": [
+                184,
+                186,
+                187
+            ]
+        },
+        {
+            "name": "auto_361",
+            "type": "sphere",
+            "center": [
+                4356,
+                220,
+                -1149
+            ],
+            "radius": 10,
+            "color": [
+                235,
+                7,
+                24
+            ]
+        },
+        {
+            "name": "auto_362",
+            "type": "sphere",
+            "center": [
+                2439,
+                -118,
+                -1805
+            ],
+            "radius": 66,
+            "color": [
+                231,
+                210,
+                202
+            ]
+        },
+        {
+            "name": "auto_363",
+            "type": "sphere",
+            "center": [
+                4758,
+                -692,
+                -1865
+            ],
+            "radius": 36,
+            "color": [
+                220,
+                105,
+                186
+            ]
+        },
+        {
+            "name": "auto_364",
+            "type": "sphere",
+            "center": [
+                4321,
+                123,
+                -772
+            ],
+            "radius": 70,
+            "color": [
+                224,
+                38,
+                103
+            ]
+        },
+        {
+            "name": "auto_365",
+            "type": "sphere",
+            "center": [
+                2354,
+                782,
+                676
+            ],
+            "radius": 67,
+            "color": [
+                63,
+                246,
+                142
+            ]
+        },
+        {
+            "name": "auto_366",
+            "type": "sphere",
+            "center": [
+                613,
+                562,
+                684
+            ],
+            "radius": 52,
+            "color": [
+                63,
+                63,
+                205
+            ]
+        },
+        {
+            "name": "auto_367",
+            "type": "sphere",
+            "center": [
+                1633,
+                -699,
+                1400
+            ],
+            "radius": 32,
+            "color": [
+                98,
+                32,
+                95
+            ]
+        },
+        {
+            "name": "auto_368",
+            "type": "sphere",
+            "center": [
+                3450,
+                -78,
+                323
+            ],
+            "radius": 74,
+            "color": [
+                10,
+                64,
+                118
+            ]
+        },
+        {
+            "name": "auto_369",
+            "type": "sphere",
+            "center": [
+                4721,
+                -556,
+                -1228
+            ],
+            "radius": 23,
+            "color": [
+                156,
+                159,
+                234
+            ]
+        },
+        {
+            "name": "auto_370",
+            "type": "sphere",
+            "center": [
+                2414,
+                651,
+                -1906
+            ],
+            "radius": 64,
+            "color": [
+                156,
+                75,
+                146
+            ]
+        },
+        {
+            "name": "auto_371",
+            "type": "sphere",
+            "center": [
+                319,
+                -388,
+                1431
+            ],
+            "radius": 53,
+            "color": [
+                144,
+                182,
+                88
+            ]
+        },
+        {
+            "name": "auto_372",
+            "type": "sphere",
+            "center": [
+                3951,
+                593,
+                261
+            ],
+            "radius": 50,
+            "color": [
+                153,
+                55,
+                11
+            ]
+        },
+        {
+            "name": "auto_373",
+            "type": "sphere",
+            "center": [
+                3515,
+                605,
+                -763
+            ],
+            "radius": 37,
+            "color": [
+                203,
+                252,
+                43
+            ]
+        },
+        {
+            "name": "auto_374",
+            "type": "sphere",
+            "center": [
+                2232,
+                722,
+                1062
+            ],
+            "radius": 79,
+            "color": [
+                207,
+                13,
+                212
+            ]
+        },
+        {
+            "name": "auto_375",
+            "type": "sphere",
+            "center": [
+                3621,
+                -597,
+                1079
+            ],
+            "radius": 80,
+            "color": [
+                31,
+                110,
+                244
+            ]
+        },
+        {
+            "name": "auto_376",
+            "type": "sphere",
+            "center": [
+                2647,
+                -427,
+                91
+            ],
+            "radius": 52,
+            "color": [
+                243,
+                89,
+                146
+            ]
+        },
+        {
+            "name": "auto_377",
+            "type": "sphere",
+            "center": [
+                4876,
+                -131,
+                272
+            ],
+            "radius": 24,
+            "color": [
+                40,
+                161,
+                108
+            ]
+        },
+        {
+            "name": "auto_378",
+            "type": "sphere",
+            "center": [
+                1345,
+                -42,
+                -1194
+            ],
+            "radius": 43,
+            "color": [
+                78,
+                110,
+                78
+            ]
+        },
+        {
+            "name": "auto_379",
+            "type": "sphere",
+            "center": [
+                1846,
+                613,
+                1546
+            ],
+            "radius": 57,
+            "color": [
+                57,
+                217,
+                41
+            ]
+        },
+        {
+            "name": "auto_380",
+            "type": "sphere",
+            "center": [
+                3690,
+                915,
+                862
+            ],
+            "radius": 48,
+            "color": [
+                169,
+                135,
+                143
+            ]
+        },
+        {
+            "name": "auto_381",
+            "type": "sphere",
+            "center": [
+                3602,
+                473,
+                -597
+            ],
+            "radius": 71,
+            "color": [
+                107,
+                212,
+                201
+            ]
+        },
+        {
+            "name": "auto_382",
+            "type": "sphere",
+            "center": [
+                2719,
+                998,
+                -990
+            ],
+            "radius": 31,
+            "color": [
+                26,
+                126,
+                235
+            ]
+        },
+        {
+            "name": "auto_383",
+            "type": "sphere",
+            "center": [
+                1771,
+                -606,
+                -53
+            ],
+            "radius": 43,
+            "color": [
+                220,
+                225,
+                58
+            ]
+        },
+        {
+            "name": "auto_384",
+            "type": "sphere",
+            "center": [
+                1304,
+                535,
+                -662
+            ],
+            "radius": 47,
+            "color": [
+                221,
+                181,
+                54
+            ]
+        },
+        {
+            "name": "auto_385",
+            "type": "sphere",
+            "center": [
+                3125,
+                -184,
+                -1184
+            ],
+            "radius": 33,
+            "color": [
+                9,
+                50,
+                69
+            ]
+        },
+        {
+            "name": "auto_386",
+            "type": "sphere",
+            "center": [
+                2820,
+                -328,
+                1010
+            ],
+            "radius": 60,
+            "color": [
+                218,
+                155,
+                102
+            ]
+        },
+        {
+            "name": "auto_387",
+            "type": "sphere",
+            "center": [
+                963,
+                360,
+                -1541
+            ],
+            "radius": 26,
+            "color": [
+                131,
+                52,
+                114
+            ]
+        },
+        {
+            "name": "auto_388",
+            "type": "sphere",
+            "center": [
+                4198,
+                674,
+                1279
+            ],
+            "radius": 59,
+            "color": [
+                29,
+                177,
+                83
+            ]
+        },
+        {
+            "name": "auto_389",
+            "type": "sphere",
+            "center": [
+                2602,
+                -305,
+                1394
+            ],
+            "radius": 31,
+            "color": [
+                136,
+                101,
+                5
+            ]
+        },
+        {
+            "name": "auto_390",
+            "type": "sphere",
+            "center": [
+                1649,
+                769,
+                1068
+            ],
+            "radius": 78,
+            "color": [
+                201,
+                105,
+                43
+            ]
+        },
+        {
+            "name": "auto_391",
+            "type": "sphere",
+            "center": [
+                1741,
+                -113,
+                1375
+            ],
+            "radius": 28,
+            "color": [
+                235,
+                174,
+                62
+            ]
+        },
+        {
+            "name": "auto_392",
+            "type": "sphere",
+            "center": [
+                1279,
+                496,
+                1867
+            ],
+            "radius": 50,
+            "color": [
+                58,
+                243,
+                169
+            ]
+        },
+        {
+            "name": "auto_393",
+            "type": "sphere",
+            "center": [
+                2637,
+                -319,
+                1767
+            ],
+            "radius": 17,
+            "color": [
+                232,
+                71,
+                220
+            ]
+        },
+        {
+            "name": "auto_394",
+            "type": "sphere",
+            "center": [
+                2785,
+                -469,
+                1522
+            ],
+            "radius": 72,
+            "color": [
+                179,
+                37,
+                134
+            ]
+        },
+        {
+            "name": "auto_395",
+            "type": "sphere",
+            "center": [
+                1664,
+                977,
+                -816
+            ],
+            "radius": 61,
+            "color": [
+                124,
+                229,
+                152
+            ]
+        },
+        {
+            "name": "auto_396",
+            "type": "sphere",
+            "center": [
+                1256,
+                -514,
+                402
+            ],
+            "radius": 29,
+            "color": [
+                178,
+                114,
+                118
+            ]
+        },
+        {
+            "name": "auto_397",
+            "type": "sphere",
+            "center": [
+                1613,
+                904,
+                -1485
+            ],
+            "radius": 35,
+            "color": [
+                188,
+                12,
+                136
+            ]
+        },
+        {
+            "name": "auto_398",
+            "type": "sphere",
+            "center": [
+                3063,
+                71,
+                -561
+            ],
+            "radius": 15,
+            "color": [
+                55,
+                244,
+                47
+            ]
+        },
+        {
+            "name": "auto_399",
+            "type": "sphere",
+            "center": [
+                4831,
+                266,
+                -1240
+            ],
+            "radius": 29,
+            "color": [
+                19,
+                212,
+                98
+            ]
+        },
+        {
+            "name": "auto_400",
+            "type": "sphere",
+            "center": [
+                4909,
+                -127,
+                -1179
+            ],
+            "radius": 51,
+            "color": [
+                119,
+                5,
+                104
+            ]
+        },
+        {
+            "name": "auto_401",
+            "type": "sphere",
+            "center": [
+                1274,
+                236,
+                -1286
+            ],
+            "radius": 80,
+            "color": [
+                36,
+                27,
+                227
+            ]
+        },
+        {
+            "name": "auto_402",
+            "type": "sphere",
+            "center": [
+                1161,
+                755,
+                1350
+            ],
+            "radius": 47,
+            "color": [
+                217,
+                29,
+                230
+            ]
+        },
+        {
+            "name": "auto_403",
+            "type": "sphere",
+            "center": [
+                425,
+                -140,
+                -1422
+            ],
+            "radius": 24,
+            "color": [
+                143,
+                8,
+                121
+            ]
+        },
+        {
+            "name": "auto_404",
+            "type": "sphere",
+            "center": [
+                322,
+                -307,
+                -1844
+            ],
+            "radius": 64,
+            "color": [
+                214,
+                71,
+                179
+            ]
+        },
+        {
+            "name": "auto_405",
+            "type": "sphere",
+            "center": [
+                3418,
+                -507,
+                -638
+            ],
+            "radius": 77,
+            "color": [
+                3,
+                241,
+                71
+            ]
+        },
+        {
+            "name": "auto_406",
+            "type": "sphere",
+            "center": [
+                3235,
+                312,
+                -160
+            ],
+            "radius": 25,
+            "color": [
+                126,
+                175,
+                68
+            ]
+        },
+        {
+            "name": "auto_407",
+            "type": "sphere",
+            "center": [
+                4982,
+                292,
+                1239
+            ],
+            "radius": 71,
+            "color": [
+                36,
+                35,
+                249
+            ]
+        },
+        {
+            "name": "auto_408",
+            "type": "sphere",
+            "center": [
+                4167,
+                989,
+                978
+            ],
+            "radius": 38,
+            "color": [
+                126,
+                194,
+                236
+            ]
+        },
+        {
+            "name": "auto_409",
+            "type": "sphere",
+            "center": [
+                1839,
+                89,
+                -432
+            ],
+            "radius": 62,
+            "color": [
+                203,
+                63,
+                118
+            ]
+        },
+        {
+            "name": "auto_410",
+            "type": "sphere",
+            "center": [
+                523,
+                677,
+                1200
+            ],
+            "radius": 29,
+            "color": [
+                251,
+                9,
+                24
+            ]
+        },
+        {
+            "name": "auto_411",
+            "type": "sphere",
+            "center": [
+                1104,
+                300,
+                1901
+            ],
+            "radius": 56,
+            "color": [
+                172,
+                61,
+                233
+            ]
+        },
+        {
+            "name": "auto_412",
+            "type": "sphere",
+            "center": [
+                1568,
+                185,
+                -715
+            ],
+            "radius": 76,
+            "color": [
+                90,
+                198,
+                0
+            ]
+        },
+        {
+            "name": "auto_413",
+            "type": "sphere",
+            "center": [
+                3413,
+                890,
+                1970
+            ],
+            "radius": 15,
+            "color": [
+                23,
+                159,
+                0
+            ]
+        },
+        {
+            "name": "auto_414",
+            "type": "sphere",
+            "center": [
+                4914,
+                142,
+                -1790
+            ],
+            "radius": 11,
+            "color": [
+                92,
+                88,
+                154
+            ]
+        },
+        {
+            "name": "auto_415",
+            "type": "sphere",
+            "center": [
+                3240,
+                -657,
+                -220
+            ],
+            "radius": 62,
+            "color": [
+                112,
+                81,
+                83
+            ]
+        },
+        {
+            "name": "auto_416",
+            "type": "sphere",
+            "center": [
+                3563,
+                852,
+                -1932
+            ],
+            "radius": 16,
+            "color": [
+                130,
+                143,
+                209
+            ]
+        },
+        {
+            "name": "auto_417",
+            "type": "sphere",
+            "center": [
+                1578,
+                493,
+                26
+            ],
+            "radius": 61,
+            "color": [
+                198,
+                30,
+                253
+            ]
+        },
+        {
+            "name": "auto_418",
+            "type": "sphere",
+            "center": [
+                3432,
+                300,
+                698
+            ],
+            "radius": 51,
+            "color": [
+                162,
+                0,
+                51
+            ]
+        },
+        {
+            "name": "auto_419",
+            "type": "sphere",
+            "center": [
+                629,
+                385,
+                1895
+            ],
+            "radius": 11,
+            "color": [
+                188,
+                231,
+                36
+            ]
+        },
+        {
+            "name": "auto_420",
+            "type": "sphere",
+            "center": [
+                3285,
+                -584,
+                635
+            ],
+            "radius": 54,
+            "color": [
+                35,
+                68,
+                60
+            ]
+        },
+        {
+            "name": "auto_421",
+            "type": "sphere",
+            "center": [
+                4543,
+                294,
+                -1503
+            ],
+            "radius": 22,
+            "color": [
+                45,
+                83,
+                209
+            ]
+        },
+        {
+            "name": "auto_422",
+            "type": "sphere",
+            "center": [
+                2254,
+                -612,
+                -1626
+            ],
+            "radius": 70,
+            "color": [
+                37,
+                67,
+                153
+            ]
+        },
+        {
+            "name": "auto_423",
+            "type": "sphere",
+            "center": [
+                2028,
+                919,
+                1924
+            ],
+            "radius": 48,
+            "color": [
+                57,
+                117,
+                114
+            ]
+        },
+        {
+            "name": "auto_424",
+            "type": "sphere",
+            "center": [
+                2957,
+                802,
+                -612
+            ],
+            "radius": 22,
+            "color": [
+                245,
+                241,
+                102
+            ]
+        },
+        {
+            "name": "auto_425",
+            "type": "sphere",
+            "center": [
+                3142,
+                891,
+                -1700
+            ],
+            "radius": 11,
+            "color": [
+                22,
+                143,
+                114
+            ]
+        },
+        {
+            "name": "auto_426",
+            "type": "sphere",
+            "center": [
+                2093,
+                645,
+                646
+            ],
+            "radius": 53,
+            "color": [
+                107,
+                56,
+                31
+            ]
+        },
+        {
+            "name": "auto_427",
+            "type": "sphere",
+            "center": [
+                3059,
+                533,
+                1586
+            ],
+            "radius": 42,
+            "color": [
+                185,
+                236,
+                107
+            ]
+        },
+        {
+            "name": "auto_428",
+            "type": "sphere",
+            "center": [
+                1075,
+                282,
+                -1761
+            ],
+            "radius": 19,
+            "color": [
+                19,
+                106,
+                206
+            ]
+        },
+        {
+            "name": "auto_429",
+            "type": "sphere",
+            "center": [
+                2373,
+                -552,
+                -403
+            ],
+            "radius": 20,
+            "color": [
+                60,
+                24,
+                2
+            ]
+        },
+        {
+            "name": "auto_430",
+            "type": "sphere",
+            "center": [
+                4553,
+                620,
+                -1779
+            ],
+            "radius": 23,
+            "color": [
+                146,
+                188,
+                102
+            ]
+        },
+        {
+            "name": "auto_431",
+            "type": "sphere",
+            "center": [
+                1755,
+                -87,
+                579
+            ],
+            "radius": 32,
+            "color": [
+                209,
+                24,
+                237
+            ]
+        },
+        {
+            "name": "auto_432",
+            "type": "sphere",
+            "center": [
+                1463,
+                112,
+                1086
+            ],
+            "radius": 16,
+            "color": [
+                117,
+                11,
+                9
+            ]
+        },
+        {
+            "name": "auto_433",
+            "type": "sphere",
+            "center": [
+                1035,
+                338,
+                -1809
+            ],
+            "radius": 73,
+            "color": [
+                186,
+                179,
+                39
+            ]
+        },
+        {
+            "name": "auto_434",
+            "type": "sphere",
+            "center": [
+                3312,
+                -496,
+                836
+            ],
+            "radius": 71,
+            "color": [
+                241,
+                177,
+                123
+            ]
+        },
+        {
+            "name": "auto_435",
+            "type": "sphere",
+            "center": [
+                2081,
+                293,
+                1184
+            ],
+            "radius": 34,
+            "color": [
+                44,
+                228,
+                206
+            ]
+        },
+        {
+            "name": "auto_436",
+            "type": "sphere",
+            "center": [
+                3135,
+                43,
+                719
+            ],
+            "radius": 16,
+            "color": [
+                159,
+                209,
+                55
+            ]
+        },
+        {
+            "name": "auto_437",
+            "type": "sphere",
+            "center": [
+                1423,
+                -447,
+                -1059
+            ],
+            "radius": 77,
+            "color": [
+                3,
+                209,
+                65
+            ]
+        },
+        {
+            "name": "auto_438",
+            "type": "sphere",
+            "center": [
+                1782,
+                313,
+                -1856
+            ],
+            "radius": 10,
+            "color": [
+                232,
+                141,
+                189
+            ]
+        },
+        {
+            "name": "auto_439",
+            "type": "sphere",
+            "center": [
+                2169,
+                183,
+                -209
+            ],
+            "radius": 29,
+            "color": [
+                61,
+                192,
+                47
+            ]
+        },
+        {
+            "name": "auto_440",
+            "type": "sphere",
+            "center": [
+                4843,
+                571,
+                -373
+            ],
+            "radius": 13,
+            "color": [
+                223,
+                47,
+                201
+            ]
+        },
+        {
+            "name": "auto_441",
+            "type": "sphere",
+            "center": [
+                4566,
+                835,
+                780
+            ],
+            "radius": 14,
+            "color": [
+                62,
+                32,
+                91
+            ]
+        },
+        {
+            "name": "auto_442",
+            "type": "sphere",
+            "center": [
+                3534,
+                -373,
+                -670
+            ],
+            "radius": 24,
+            "color": [
+                151,
+                81,
+                76
+            ]
+        },
+        {
+            "name": "auto_443",
+            "type": "sphere",
+            "center": [
+                342,
+                -113,
+                -845
+            ],
+            "radius": 27,
+            "color": [
+                96,
+                197,
+                9
+            ]
+        },
+        {
+            "name": "auto_444",
+            "type": "sphere",
+            "center": [
+                3852,
+                197,
+                -377
+            ],
+            "radius": 62,
+            "color": [
+                153,
+                142,
+                97
+            ]
+        },
+        {
+            "name": "auto_445",
+            "type": "sphere",
+            "center": [
+                3673,
+                386,
+                -131
+            ],
+            "radius": 13,
+            "color": [
+                66,
+                160,
+                218
+            ]
+        },
+        {
+            "name": "auto_446",
+            "type": "sphere",
+            "center": [
+                2409,
+                970,
+                -695
+            ],
+            "radius": 15,
+            "color": [
+                90,
+                68,
+                156
+            ]
+        },
+        {
+            "name": "auto_447",
+            "type": "sphere",
+            "center": [
+                2512,
+                -661,
+                1101
+            ],
+            "radius": 53,
+            "color": [
+                36,
+                111,
+                114
+            ]
+        },
+        {
+            "name": "auto_448",
+            "type": "sphere",
+            "center": [
+                847,
+                696,
+                250
+            ],
+            "radius": 43,
+            "color": [
+                77,
+                206,
+                146
+            ]
+        },
+        {
+            "name": "auto_449",
+            "type": "sphere",
+            "center": [
+                4800,
+                -259,
+                406
+            ],
+            "radius": 40,
+            "color": [
+                8,
+                53,
+                87
+            ]
+        },
+        {
+            "name": "auto_450",
+            "type": "sphere",
+            "center": [
+                2187,
+                -424,
+                -756
+            ],
+            "radius": 37,
+            "color": [
+                191,
+                166,
+                235
+            ]
+        },
+        {
+            "name": "auto_451",
+            "type": "sphere",
+            "center": [
+                2462,
+                387,
+                106
+            ],
+            "radius": 59,
+            "color": [
+                99,
+                22,
+                20
+            ]
+        },
+        {
+            "name": "auto_452",
+            "type": "sphere",
+            "center": [
+                3553,
+                770,
+                336
+            ],
+            "radius": 22,
+            "color": [
+                120,
+                229,
+                84
+            ]
+        },
+        {
+            "name": "auto_453",
+            "type": "sphere",
+            "center": [
+                4752,
+                -175,
+                195
+            ],
+            "radius": 54,
+            "color": [
+                101,
+                30,
+                79
+            ]
+        },
+        {
+            "name": "auto_454",
+            "type": "sphere",
+            "center": [
+                1890,
+                561,
+                1315
+            ],
+            "radius": 33,
+            "color": [
+                29,
+                186,
+                224
+            ]
+        },
+        {
+            "name": "auto_455",
+            "type": "sphere",
+            "center": [
+                4164,
+                -461,
+                1895
+            ],
+            "radius": 12,
+            "color": [
+                30,
+                45,
+                144
+            ]
+        },
+        {
+            "name": "auto_456",
+            "type": "sphere",
+            "center": [
+                4935,
+                159,
+                -1445
+            ],
+            "radius": 24,
+            "color": [
+                198,
+                23,
+                14
+            ]
+        },
+        {
+            "name": "auto_457",
+            "type": "sphere",
+            "center": [
+                3455,
+                -109,
+                877
+            ],
+            "radius": 24,
+            "color": [
+                82,
+                88,
+                202
+            ]
+        },
+        {
+            "name": "auto_458",
+            "type": "sphere",
+            "center": [
+                2670,
+                432,
+                -917
+            ],
+            "radius": 59,
+            "color": [
+                182,
+                170,
+                65
+            ]
+        },
+        {
+            "name": "auto_459",
+            "type": "sphere",
+            "center": [
+                4683,
+                223,
+                -501
+            ],
+            "radius": 30,
+            "color": [
+                110,
+                6,
+                78
+            ]
+        },
+        {
+            "name": "auto_460",
+            "type": "sphere",
+            "center": [
+                4993,
+                -588,
+                -271
+            ],
+            "radius": 71,
+            "color": [
+                147,
+                165,
+                11
+            ]
+        },
+        {
+            "name": "auto_461",
+            "type": "sphere",
+            "center": [
+                4485,
+                608,
+                -852
+            ],
+            "radius": 23,
+            "color": [
+                90,
+                130,
+                60
+            ]
+        },
+        {
+            "name": "auto_462",
+            "type": "sphere",
+            "center": [
+                3274,
+                739,
+                -1765
+            ],
+            "radius": 58,
+            "color": [
+                144,
+                209,
+                29
+            ]
+        },
+        {
+            "name": "auto_463",
+            "type": "sphere",
+            "center": [
+                3160,
+                -625,
+                94
+            ],
+            "radius": 52,
+            "color": [
+                241,
+                140,
+                5
+            ]
+        },
+        {
+            "name": "auto_464",
+            "type": "sphere",
+            "center": [
+                926,
+                710,
+                -1817
+            ],
+            "radius": 78,
+            "color": [
+                131,
+                23,
+                115
+            ]
+        },
+        {
+            "name": "auto_465",
+            "type": "sphere",
+            "center": [
+                4734,
+                646,
+                -1871
+            ],
+            "radius": 10,
+            "color": [
+                5,
+                193,
+                98
+            ]
+        },
+        {
+            "name": "auto_466",
+            "type": "sphere",
+            "center": [
+                3385,
+                -510,
+                1832
+            ],
+            "radius": 69,
+            "color": [
+                67,
+                118,
+                72
+            ]
+        },
+        {
+            "name": "auto_467",
+            "type": "sphere",
+            "center": [
+                4643,
+                -132,
+                -718
+            ],
+            "radius": 18,
+            "color": [
+                71,
+                146,
+                137
+            ]
+        },
+        {
+            "name": "auto_468",
+            "type": "sphere",
+            "center": [
+                1834,
+                341,
+                -1361
+            ],
+            "radius": 72,
+            "color": [
+                16,
+                212,
+                169
+            ]
+        },
+        {
+            "name": "auto_469",
+            "type": "sphere",
+            "center": [
+                3871,
+                902,
+                109
+            ],
+            "radius": 19,
+            "color": [
+                186,
+                28,
+                35
+            ]
+        },
+        {
+            "name": "auto_470",
+            "type": "sphere",
+            "center": [
+                1471,
+                242,
+                -201
+            ],
+            "radius": 21,
+            "color": [
+                172,
+                192,
+                240
+            ]
+        },
+        {
+            "name": "auto_471",
+            "type": "sphere",
+            "center": [
+                2119,
+                918,
+                -1764
+            ],
+            "radius": 34,
+            "color": [
+                188,
+                235,
+                20
+            ]
+        },
+        {
+            "name": "auto_472",
+            "type": "sphere",
+            "center": [
+                1036,
+                645,
+                961
+            ],
+            "radius": 59,
+            "color": [
+                152,
+                105,
+                8
+            ]
+        },
+        {
+            "name": "auto_473",
+            "type": "sphere",
+            "center": [
+                1459,
+                177,
+                1748
+            ],
+            "radius": 28,
+            "color": [
+                150,
+                79,
+                28
+            ]
+        },
+        {
+            "name": "auto_474",
+            "type": "sphere",
+            "center": [
+                1527,
+                228,
+                1628
+            ],
+            "radius": 68,
+            "color": [
+                193,
+                3,
+                31
+            ]
+        },
+        {
+            "name": "auto_475",
+            "type": "sphere",
+            "center": [
+                640,
+                475,
+                -791
+            ],
+            "radius": 21,
+            "color": [
+                219,
+                200,
+                28
+            ]
+        },
+        {
+            "name": "auto_476",
+            "type": "sphere",
+            "center": [
+                771,
+                199,
+                -1013
+            ],
+            "radius": 13,
+            "color": [
+                125,
+                253,
+                141
+            ]
+        },
+        {
+            "name": "auto_477",
+            "type": "sphere",
+            "center": [
+                4005,
+                856,
+                1654
+            ],
+            "radius": 39,
+            "color": [
+                96,
+                30,
+                167
+            ]
+        },
+        {
+            "name": "auto_478",
+            "type": "sphere",
+            "center": [
+                790,
+                -16,
+                -695
+            ],
+            "radius": 64,
+            "color": [
+                233,
+                94,
+                47
+            ]
+        },
+        {
+            "name": "auto_479",
+            "type": "sphere",
+            "center": [
+                3987,
+                -494,
+                -516
+            ],
+            "radius": 76,
+            "color": [
+                69,
+                182,
+                18
+            ]
+        },
+        {
+            "name": "auto_480",
+            "type": "sphere",
+            "center": [
+                2687,
+                -664,
+                -332
+            ],
+            "radius": 44,
+            "color": [
+                41,
+                184,
+                69
+            ]
+        },
+        {
+            "name": "auto_481",
+            "type": "sphere",
+            "center": [
+                2125,
+                550,
+                -1220
+            ],
+            "radius": 73,
+            "color": [
+                205,
+                121,
+                115
+            ]
+        },
+        {
+            "name": "auto_482",
+            "type": "sphere",
+            "center": [
+                2649,
+                554,
+                498
+            ],
+            "radius": 38,
+            "color": [
+                29,
+                211,
+                12
+            ]
+        },
+        {
+            "name": "auto_483",
+            "type": "sphere",
+            "center": [
+                1789,
+                -192,
+                -1622
+            ],
+            "radius": 52,
+            "color": [
+                31,
+                126,
+                57
+            ]
+        },
+        {
+            "name": "auto_484",
+            "type": "sphere",
+            "center": [
+                2943,
+                996,
+                -1868
+            ],
+            "radius": 68,
+            "color": [
+                11,
+                21,
+                83
+            ]
+        },
+        {
+            "name": "auto_485",
+            "type": "sphere",
+            "center": [
+                4612,
+                389,
+                -1591
+            ],
+            "radius": 41,
+            "color": [
+                108,
+                32,
+                15
+            ]
+        },
+        {
+            "name": "auto_486",
+            "type": "sphere",
+            "center": [
+                714,
+                224,
+                892
+            ],
+            "radius": 40,
+            "color": [
+                233,
+                19,
+                55
+            ]
+        },
+        {
+            "name": "auto_487",
+            "type": "sphere",
+            "center": [
+                4074,
+                -354,
+                1570
+            ],
+            "radius": 65,
+            "color": [
+                152,
+                157,
+                61
+            ]
+        },
+        {
+            "name": "auto_488",
+            "type": "sphere",
+            "center": [
+                2568,
+                -72,
+                916
+            ],
+            "radius": 80,
+            "color": [
+                253,
+                144,
+                206
+            ]
+        },
+        {
+            "name": "auto_489",
+            "type": "sphere",
+            "center": [
+                3057,
+                -578,
+                523
+            ],
+            "radius": 36,
+            "color": [
+                87,
+                19,
+                16
+            ]
+        },
+        {
+            "name": "auto_490",
+            "type": "sphere",
+            "center": [
+                3987,
+                -162,
+                1699
+            ],
+            "radius": 38,
+            "color": [
+                141,
+                53,
+                133
+            ]
+        },
+        {
+            "name": "auto_491",
+            "type": "sphere",
+            "center": [
+                2670,
+                617,
+                311
+            ],
+            "radius": 17,
+            "color": [
+                189,
+                162,
+                120
+            ]
+        },
+        {
+            "name": "auto_492",
+            "type": "sphere",
+            "center": [
+                4699,
+                406,
+                1403
+            ],
+            "radius": 74,
+            "color": [
+                143,
+                56,
+                163
+            ]
+        },
+        {
+            "name": "auto_493",
+            "type": "sphere",
+            "center": [
+                4108,
+                874,
+                1273
+            ],
+            "radius": 80,
+            "color": [
+                74,
+                112,
+                8
+            ]
+        },
+        {
+            "name": "auto_494",
+            "type": "sphere",
+            "center": [
+                1085,
+                580,
+                1158
+            ],
+            "radius": 49,
+            "color": [
+                252,
+                3,
+                7
+            ]
+        },
+        {
+            "name": "auto_495",
+            "type": "sphere",
+            "center": [
+                2319,
+                -252,
+                -444
+            ],
+            "radius": 76,
+            "color": [
+                216,
+                137,
+                94
+            ]
+        },
+        {
+            "name": "auto_496",
+            "type": "sphere",
+            "center": [
+                3477,
+                612,
+                1862
+            ],
+            "radius": 67,
+            "color": [
+                160,
+                133,
+                78
+            ]
+        },
+        {
+            "name": "auto_497",
+            "type": "sphere",
+            "center": [
+                899,
+                -319,
+                -1637
+            ],
+            "radius": 32,
+            "color": [
+                8,
+                253,
+                189
+            ]
+        },
+        {
+            "name": "auto_498",
+            "type": "sphere",
+            "center": [
+                4147,
+                768,
+                999
+            ],
+            "radius": 62,
+            "color": [
+                76,
+                71,
+                188
+            ]
+        },
+        {
+            "name": "auto_499",
+            "type": "sphere",
+            "center": [
+                2593,
+                631,
+                1614
+            ],
+            "radius": 71,
+            "color": [
+                211,
+                195,
+                167
+            ]
+        }
+    ]
+}

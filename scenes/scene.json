@@ -1,0 +1,63 @@
+{
+    "window":
+    {
+        "width": 1280,
+        "height": 720
+    },
+    "camera":
+    {
+        "initial_position": [-800, 0, 0],
+        "initial_direction": [1, 0, 0]
+    },
+    "light":
+    {
+        "initial_position": [0, 200, 100]
+    },
+    "shapes":
+    [
+        {
+            "name": "cyan",
+            "type": "sphere",
+            "center": [500, 100, 100],
+            "radius": 100,
+            "color": [0, 255, 255]
+        },
+        {
+            "name": "yellow",
+            "type": "sphere",
+            "center": [400, 100, 300],
+            "radius": 80,
+            "color": [255, 255, 0]
+        },
+        {
+            "name": "green",
+            "type": "sphere",
+            "center": [400, 100, -200],
+            "radius": 80,
+            "color": [150, 255, 0]
+        },
+        {
+            "name": "little red",
+            "type": "sphere",
+            "center": [350, 150, 100],
+            "radius": 30,
+            "color": [255, 0, 0]
+        },
+        {
+            "name": "floor",
+            "type": "plane",
+            "position": [0, -1000, 0],
+            "vector": [0, 1, 0],
+            "color": [255, 255, 255]
+        },
+        {
+            "name": "wall",
+            "type": "plane",
+            "position": [6000, 2000, 100],
+            "vector": [-1, 0, 0],
+            "color": [150, 200, 255]
+        }
+    ]
+}
+
+
