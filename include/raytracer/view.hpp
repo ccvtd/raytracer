@@ -37,11 +37,6 @@ class View {
     std::vector<Plane> planes;          // planes in the scene
 
 
-    // GPU
-    unsigned char* d_data = nullptr;
-    Sphere *d_spheres = nullptr;
-    Plane *d_planes = nullptr;
-
     public:
 
     View() {}

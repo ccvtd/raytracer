@@ -116,9 +116,8 @@ int main(int argc, char* argv[]) {
     raytracer::View view;
     json_parser(argv[argc-1], view);
 
-
-    #ifdef USE_SDL
     bool headless = false;
+    int iteration = 1;
 
     for (int i = 1; i < argc-1 && !headless; i++) {
         if (std::string(argv[i]) == "--headless") {
@@ -126,30 +125,53 @@ int main(int argc, char* argv[]) {
         }
     }
 
-    if(!headless)
-        main_sdl(view);
-    else {
+    for (int i = 1; i < argc-1; i++) {
+        if (std::string(argv[i]) == "--it") {
+            iteration = atoi(argv[i+1]);
+        }
+    }
+
+    #ifdef USE_SDL
+        if(!headless) {
+            main_sdl(view);
+            return 0;
+        }
+    #endif
+
+    std::chrono::duration<double> elapsed;
+    double sum = 0;
+
+    #ifdef USE_CUDA
+        {
+            auto start = std::chrono::high_resolution_clock::now();
+            view.render();
+            auto end = std::chrono::high_resolution_clock::now();
+
+            elapsed = end - start;
+
+            std::cout << "GPU warm-up rendering time: " << elapsed.count() << " seconds\n";
+        }
+    #endif
+
+    for(int i = 0; i < iteration; i++) {
         auto start = std::chrono::high_resolution_clock::now();
         view.render();
         auto end = std::chrono::high_resolution_clock::now();
-        view.save_view();
 
-        std::chrono::duration<double> elapsed = end - start;
-        std::cout << "Elapsed time: " << elapsed.count() << " seconds\n";
+        elapsed = end - start;
+        sum += elapsed.count();
     }
     
-    #else
+    std::cout << "Mean rendering time: " << sum / iteration << " seconds (" << iteration << " iterations)\n";
+
+
     auto start = std::chrono::high_resolution_clock::now();
-    view.render();
-    auto end = std::chrono::high_resolution_clock::now();
     view.save_view();
+    auto end = std::chrono::high_resolution_clock::now();
 
-    std::chrono::duration<double> elapsed = end - start;
-    std::cout << "Elapsed time: " << elapsed.count() << " seconds\n";
-    #endif
-    
+    elapsed = end - start;
+    std::cout << "Writing time: " << elapsed.count() << " seconds\n";
 
-    // useless
     return 0;
 }
 
